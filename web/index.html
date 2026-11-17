@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ReadMy — Catalogue des Profils GitHub Autonomes & Indestructibles</title>
+  <meta name="description" content="Catalogue de 22 gabarits pour concevoir un README de profil GitHub autonome. 100% GFM et SVG locaux, zéro dépendance d'exécution." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23171717'/><text x='50' y='68' font-size='50' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='bold'>R</text></svg>" />
+  
+  <!-- Typography: GeistSans & GeistMono via Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600&family=Geist+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="./tokens.css" />
+  <link rel="stylesheet" href="./app.css" />
+</head>
+<body>
+
+  <!-- Top Sticky Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <div class="nav-brand-group">
+        <a href="#" class="nav-brand">
+          <span class="brand-monogram">ReadMy</span>
+          <span class="brand-tag">v2.0.0</span>
+        </a>
+        <nav class="nav-links-group" aria-label="Navigation principale">
+          <a href="#marketplace" class="nav-link">Explorer</a>
+          <a href="#skill" class="nav-link">AI Skill</a>
+          <button class="nav-link btn-nav-studio" id="btn-nav-open-studio">Studio Live</button>
+        </nav>
+      </div>
+
+      <div class="nav-actions">
+        <a href="https://github.com/Monde123/ReadMy/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" class="btn-secondary btn-contribute" title="Contribuer un nouveau gabarit">
+          <span>Contribuer</span>
+        </a>
+        <a href="https://github.com/Monde123/ReadMy" target="_blank" rel="noopener noreferrer" class="btn-github">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/>
+          </svg>
+          <span class="github-repo-text">Monde123/ReadMy</span>
+          <span class="star-count">★ Star</span>
+        </a>
+        <button class="theme-toggle" id="theme-toggle" aria-label="Basculer le thème">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Machinist's Blueprint Hero Section -->
+    <section class="hero">
+      <div class="container hero-content">
+        <div class="hero-label">
+          <span>Outil Open Source · 100% Local &amp; Déterministe</span>
+        </div>
+        
+        <h1 class="hero-title">
+          Le catalogue des profils GitHub autonomes, structurés et indestructibles
+        </h1>
+        
+        <p class="hero-desc">
+          Vingt-deux gabarits réutilisables conçus en pur GitHub Flavored Markdown et bannières SVG locales.
+          Aucun appel API au chargement de votre profil, aucun serveur tiers, aucune panne de badge.
+        </p>
+
+        <!-- Main Prompt / Command Field -->
+        <div class="hero-prompt-card">
+          <span class="hero-cli-prompt">$</span>
+          <input type="text" id="hero-prompt-cli" class="hero-prompt-input" value="npx readmy init" readonly />
+          <button class="btn-primary" id="btn-copy-hero-cli" title="Copier la commande">Copier</button>
+          <button class="btn-secondary" id="btn-hero-open-studio">Studio Live</button>
+        </div>
+
+        <!-- Suggestion Chips Row -->
+        <div class="hero-chips-row">
+          <span class="chips-label">Suggestions :</span>
+          <button class="chip-suggestion" data-chip="npx readmy init"><code>npx readmy init</code></button>
+          <button class="chip-suggestion" data-chip="octocat">@octocat</button>
+          <button class="chip-suggestion" data-chip="031-cyberpunk-netrunner">cyberpunk</button>
+          <button class="chip-suggestion" data-chip="003-ai-engineer">ai-engineer</button>
+          <button class="chip-suggestion" data-chip="014-neon-command-center">sre-command</button>
+          <button class="chip-suggestion" data-chip="minimal">minimal</button>
+        </div>
+
+        <!-- Technical Guarantees Spec Grid -->
+        <div class="tech-spec-grid">
+          <div class="spec-card">
+            <div class="spec-label">Zéro dépendance runtime</div>
+            <div class="spec-desc">Assets SVG et tableaux Markdown intégrés localement dans votre dépôt public.</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Disponibilité 100% garantie</div>
+            <div class="spec-desc">Insensible aux indisponibilités des hébergements gratuits ou de Shields.io.</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Accessibilité WCAG 2.1 AA</div>
+            <div class="spec-desc">Contraste typographique systématiquement vérifié en modes clair et sombre.</div>
+          </div>
+          <div class="spec-card">
+            <div class="spec-label">Mise à jour GitHub Actions</div>
+            <div class="spec-desc">Génération automatisée et déterministe sans exposer de secrets tiers.</div>
+          </div>
+        </div>
+
+        <!-- Monospace Tabular Metrics Bar -->
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-val">22</span>
+            <span class="metric-lbl">Gabarits documentés</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">6</span>
+            <span class="metric-lbl">Archétypes visuels</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">0</span>
+            <span class="metric-lbl">Dépendance runtime</span>
+          </div>
+          <div class="metric-item">
+            <span class="metric-val">100%</span>
+            <span class="metric-lbl">Tests unitaires validés</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Superdesign AI Skill Section -->
+    <section class="skill-section" id="skill">
+      <div class="container">
+        <div class="skill-badge-row">
+          <span class="skill-badge">Superdesign AI Agent Skill</span>
+          <span class="skill-version">v2.1.0 · Zero-Dependency</span>
+        </div>
+        <div class="section-header">
+          <h2 class="section-title">ReadMy Profile Adapter</h2>
+          <p class="section-desc">
+            Une skill d'agent IA conçue pour auditer la fragilité de votre profil GitHub actuel, inférer votre séniorité et compiler un portfolio GFM + SVG indestructible sans aucune hallucination.
+          </p>
+        </div>
+
+        <div class="skill-grid">
+          <div class="skill-card">
+            <div class="skill-icon">⚡</div>
+            <h3 class="skill-card-title">Audit de Durabilité 0-100</h3>
+            <p class="skill-card-desc">
+              Détecte les widgets tiers défaillants (Shields.io, Heroku/Vercel dynos endormis, compteurs instables) et calcule le score de résilience de votre README actuel.
+            </p>
+            <div class="skill-metric-badge">Score Déterministe certifié</div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🧠</div>
+            <h3 class="skill-card-title">Inférence Sémantique &amp; 6 Archétypes</h3>
+            <p class="skill-card-desc">
+              Analyse vos dépôts publics et vos langages dominants pour associer automatiquement votre profil à l'un des 6 archétypes visuels (Cyber, AI Systems, SRE, Mobile, Editorial, RPG).
+            </p>
+            <div class="skill-metric-badge">6 Archétypes · 22 Gabarits</div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-icon">🛡️</div>
+            <h3 class="skill-card-title">Zéro Hallucination &amp; Souveraineté RGPD</h3>
+            <p class="skill-card-desc">
+              Interdiction absolue d'inventer des étoiles, des compétences ou des chiffres. Consentement explicite requis pour afficher votre localisation ou votre email public.
+            </p>
+            <div class="skill-metric-badge">100% Vérité Factuelle</div>
+          </div>
+        </div>
+
+        <div class="skill-cli-banner">
+          <div class="skill-cli-left">
+            <span class="skill-cli-lbl">Auditer un profil GitHub public depuis votre terminal :</span>
+            <code class="skill-cli-code">node cli/readmy.js audit octocat</code>
+          </div>
+          <button class="btn-primary" id="btn-copy-skill-cli">Copier Commande</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Marketplace / Catalog Section (Section Gap 96px) -->
+    <section class="marketplace-section" id="marketplace">
+      <div class="container">
+        <!-- Section Header -->
+        <div class="section-header catalog-header-flex">
+          <div>
+            <h2 class="section-title">Explorer le Catalogue des Gabarits</h2>
+            <p class="section-desc">
+              Chaque gabarit est une architecture complète de profil (bannière, identité, blocs ASCII, télémétrie, matrices de projets).
+            </p>
+          </div>
+        </div>
+
+        <!-- Explorer Toolbar -->
+        <div class="toolbar">
+          <div class="toolbar-header">
+            <div class="search-wrapper">
+              <span class="search-icon">⌕</span>
+              <input type="text" id="search-input" class="search-input" placeholder="Filtrer par compétence, mot-clé, persona..." autocomplete="off" />
+              <kbd class="search-kbd">/</kbd>
+            </div>
+            <div class="toolbar-actions">
+              <div id="results-count" class="badge badge-mono">22 gabarits</div>
+              <div class="view-toggle" role="group" aria-label="Mode d'affichage">
+                <button class="view-btn active" id="btn-view-grid" title="Dossiers Visuels">⊞ Dossiers</button>
+                <button class="view-btn" id="btn-view-table" title="Table Schématique">≡ Table</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Archetype Filter Pills -->
+          <div class="archetype-pills" id="archetype-pills" role="tablist">
+            <!-- Dynamically populated by app.js -->
+          </div>
+        </div>
+
+        <!-- Templates View Container: Grid View (Default) -->
+        <div class="templates-grid" id="templates-grid">
+          <!-- Dynamically populated with Mini README Viewports by app.js -->
+        </div>
+
+        <!-- Templates View Container: Schematic Table View (Alternative) -->
+        <div class="templates-table-wrapper" id="templates-table-wrapper" style="display: none;">
+          <!-- Dynamically populated by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Contribution Call-out Banner -->
+    <section class="contribute-section">
+      <div class="container">
+        <div class="contribute-box">
+          <div class="contribute-content">
+            <h3 class="contribute-title">Vous avez conçu une architecture de README unique ?</h3>
+            <p class="contribute-desc">
+              ReadMy est un projet open source 100% autonome. Proposez votre propre gabarit en pur GFM et SVG local sans dépendance via une simple Pull Request.
+            </p>
+          </div>
+          <a href="https://github.com/Monde123/ReadMy/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener noreferrer" class="btn-primary">
+            Guide de Contribution (CONTRIBUTING.md)
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Detailed Template Inspector Modal -->
+  <div class="modal-backdrop" id="template-modal" role="dialog" aria-modal="true">
+    <div class="modal-container">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h2 id="modal-template-title">Template Title</h2>
+          <p id="modal-template-persona">Persona description</p>
+        </div>
+        <button class="btn-close-modal" aria-label="Fermer">✕</button>
+      </div>
+
+      <div class="modal-body">
+        <div class="modal-tabs">
+          <button class="modal-tab-btn active" data-tab="tab-overview">Aperçu Visuel</button>
+          <button class="modal-tab-btn" data-tab="tab-markdown">Code Markdown</button>
+          <button class="modal-tab-btn" data-tab="tab-cli">Commande CLI</button>
+        </div>
+
+        <!-- Tab 1: Overview -->
+        <div class="tab-pane active" id="tab-overview">
+          <div class="modal-preview-box">
+            <div id="modal-banner-container"></div>
+          </div>
+          <h3 class="modal-section-title">Composants Structurels Actifs</h3>
+          <div id="modal-components-list" class="modal-components-flex"></div>
+        </div>
+
+        <!-- Tab 2: Markdown -->
+        <div class="tab-pane" id="tab-markdown">
+          <pre class="code-block-preview"><code id="modal-markdown-code"></code></pre>
+        </div>
+
+        <!-- Tab 3: CLI -->
+        <div class="tab-pane" id="tab-cli">
+          <p class="modal-instruction-text">
+            Exécutez cette commande dans votre terminal pour initialiser votre profil GitHub local :
+          </p>
+          <pre class="code-block-preview"><code id="modal-cli-code"></code></pre>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn-secondary btn-close-modal">Fermer</button>
+        <div class="modal-footer-actions">
+          <button class="btn-secondary" id="btn-copy-modal-cli">Copier Commande</button>
+          <button class="btn-primary" id="btn-copy-modal-md">Copier le Markdown</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Studio Live Workbench Modal -->
+  <div class="modal-backdrop" id="studio-modal" role="dialog" aria-modal="true">
+    <div class="modal-container studio-workbench-modal">
+      <div class="modal-header">
+        <div class="modal-title-group">
+          <h2>Studio Live ReadMy — Workbench d'Architecture</h2>
+          <p>Personnalisez vos données ou chargez un profil GitHub public pour tester le rendu en direct.</p>
+        </div>
+        <div class="studio-header-actions">
+          <span class="studio-sync-badge">● Temps Réel</span>
+          <button class="btn-close-modal" aria-label="Fermer">✕</button>
+        </div>
+      </div>
+
+      <div class="modal-body studio-modal-body">
+        <div class="studio-layout">
+          <!-- Left Controls Sidebar -->
+          <div class="studio-sidebar">
+            <!-- Quick Presets -->
+            <div class="studio-field">
+              <label class="studio-label">Presets Rapides</label>
+              <div class="studio-presets-row">
+                <button class="studio-preset-chip" data-preset="ai">AI Systems</button>
+                <button class="studio-preset-chip" data-preset="cyber">Cyber Hacker</button>
+                <button class="studio-preset-chip" data-preset="sre">SRE Lead</button>
+                <button class="studio-preset-chip" data-preset="founder">Founder</button>
+                <button class="studio-preset-chip" data-preset="minimal">Minimal</button>
+              </div>
+            </div>
+
+            <!-- GitHub Fetcher -->
+            <div class="studio-field">
+              <label class="studio-label" for="studio-input-handle">Charger un Profil GitHub Public</label>
+              <div class="studio-input-group">
+                <input type="text" id="studio-input-handle" class="studio-input" value="octocat" placeholder="ex: torvalds, shadcn..." />
+                <button class="btn-secondary" id="btn-studio-fetch">Charger</button>
+              </div>
+              <div class="demo-chips">
+                <button class="chip-btn" data-user="octocat">@octocat</button>
+                <button class="chip-btn" data-user="torvalds">@torvalds</button>
+                <button class="chip-btn" data-user="shadcn">@shadcn</button>
+              </div>
+            </div>
+
+            <!-- Template Select -->
+            <div class="studio-field">
+              <label class="studio-label" for="studio-template-select">Gabarit Sélectionné</label>
+              <select id="studio-template-select" class="studio-input">
+                <option value="031-cyberpunk-netrunner">031-cyberpunk-netrunner (Cyberpunk HUD)</option>
+                <option value="003-ai-engineer">003-ai-engineer (AI Inference DAG)</option>
+                <option value="014-neon-command-center">014-neon-command-center (SRE Telemetry)</option>
+                <option value="004-mobile-developer">004-mobile-developer (iOS &amp; Android Matrix)</option>
+                <option value="005-frontend-developer">005-frontend-developer (Bento &amp; Vitals)</option>
+                <option value="033-dungeon-rpg-character-sheet">033-dungeon-rpg-character-sheet (RPG)</option>
+                <option value="013-magazine-editorial">013-magazine-editorial (Editorial Gazette)</option>
+                <option value="024-pitch-deck">024-pitch-deck (Startup Pitch &amp; ARR)</option>
+                <option value="036-fintech-saas-builder">036-fintech-saas-builder (Fintech Ledger)</option>
+                <option value="034-audio-synth-rack">034-audio-synth-rack (Eurorack DSP)</option>
+                <option value="025-security-lab">025-security-lab (RFC 9116 PGP)</option>
+                <option value="016-data-dashboard">016-data-dashboard (Kafka/Flink Pipeline)</option>
+                <option value="terminal">terminal (Unix Shell Session)</option>
+                <option value="engineer">engineer (Industrial Spec)</option>
+                <option value="creator">creator (Design &amp; Shaders)</option>
+                <option value="minimal">minimal (Typographic Rule)</option>
+                <option value="academic">academic (Peer-Reviewed Papers)</option>
+                <option value="maintainer">maintainer (LTS Governance)</option>
+                <option value="founder">founder (Venture Roadmap)</option>
+                <option value="security">security (Zero Trust Hardening)</option>
+                <option value="student">student (Academic Roadmap)</option>
+                <option value="journey">journey (Milestones Timeline)</option>
+              </select>
+            </div>
+
+            <!-- Identity Inputs -->
+            <div class="studio-field">
+              <label class="studio-label" for="studio-input-name">Nom Complet</label>
+              <input type="text" id="studio-input-name" class="studio-input" value="Alex Vance" />
+            </div>
+
+            <div class="studio-field">
+              <label class="studio-label" for="studio-input-role">Titre / Rôle Technique</label>
+              <input type="text" id="studio-input-role" class="studio-input" value="Staff Infrastructure &amp; AI Systems Architect" />
+            </div>
+
+            <div class="studio-field">
+              <label class="studio-label" for="studio-input-summary">Bio &amp; Spécialité</label>
+              <textarea id="studio-input-summary" class="studio-input studio-textarea" rows="3">Building deterministic zero-dependency developer tools and low-latency distributed engines.</textarea>
+            </div>
+          </div>
+
+          <!-- Right Live Document Canvas -->
+          <div class="studio-canvas">
+            <div class="modal-tabs studio-canvas-tabs">
+              <button class="modal-tab-btn active" data-studio-tab="studio-pane-render">Aperçu Profil Réel</button>
+              <button class="modal-tab-btn" data-studio-tab="studio-pane-markdown">Code Markdown (GFM)</button>
+              <button class="modal-tab-btn" data-studio-tab="studio-pane-cli">Commande CLI</button>
+            </div>
+
+            <!-- Studio Pane 1: Live Rendered GitHub Profile -->
+            <div class="studio-tab-pane active" id="studio-pane-render">
+              <div class="github-preview-box" id="studio-rendered-github">
+                <!-- Dynamically populated with full rendered profile -->
+              </div>
+            </div>
+
+            <!-- Studio Pane 2: Markdown Code -->
+            <div class="studio-tab-pane" id="studio-pane-markdown">
+              <pre class="code-block-preview"><code id="studio-markdown-output"></code></pre>
+            </div>
+
+            <!-- Studio Pane 3: CLI Command -->
+            <div class="studio-tab-pane" id="studio-pane-cli">
+              <p class="modal-instruction-text">
+                Générez ce profil localement en ligne de commande avec la CLI sans dépendance :
+              </p>
+              <pre class="code-block-preview"><code id="studio-cli-output"></code></pre>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="modal-footer">
+        <button class="btn-secondary btn-close-modal">Fermer</button>
+        <div class="modal-footer-actions">
+          <button class="btn-secondary" id="btn-copy-studio-cli">Copier Commande</button>
+          <button class="btn-primary" id="btn-copy-studio-md">Copier le README.md Personnalisé</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Feedback -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Global Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <div class="footer-left">
+        <p>© 2026 Moise Koudanko · ReadMy sous licence MIT · 100% GFM et SVG locaux déterministes</p>
+      </div>
+      <div class="footer-links">
+        <a href="#marketplace" class="footer-link">Explorer le Catalogue</a>
+        <a href="#skill" class="footer-link">AI Skill</a>
+        <a href="https://github.com/Monde123/ReadMy/blob/main/CONTRIBUTING.md" class="footer-link" target="_blank" rel="noopener noreferrer">Contribuer</a>
+        <a href="https://github.com/Monde123/ReadMy" class="footer-link" target="_blank" rel="noopener noreferrer">Dépôt GitHub</a>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="./app.js"></script>
+</body>
+</html>

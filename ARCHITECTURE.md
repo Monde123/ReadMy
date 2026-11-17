@@ -91,6 +91,21 @@ node cli/readmy.js validate
 
 `render` sans `--profile` utilise `profile.example.yml`. `adapt` attend un JSON `{ github, consent, overrides }`.
 
+## Isolation Architecturale : Core vs Web
+
+ReadMy maintient une séparation hermétique entre deux couches de responsabilités distinctes :
+
+1. **ReadMy Core Engine (`cli/`, `lib/`, `templates/`, `components/`, `design/`, `tests/`)** :
+   - C'est le moteur de production réel des READMEs.
+   - 100% autonome, zéro dépendance externe, déterministe et conforme WCAG.
+   - La source unique de vérité (*Single Source of Truth*) réside exclusivement dans les fichiers YAML/GFM de `templates/`.
+   - Ne contient aucun code de rendu navigateur ni aucun fichier CSS web.
+
+2. **ReadMy Web Showcase (`web/`, `tools/serve.js`)** :
+   - Interface de démonstration et d'exploration interactive conçue selon le style *v0 by Vercel (A Machinist's Blueprint)*.
+   - Consomme le catalogue via un outil de synchronisation déterministe (`tools/build-web-catalog.js`).
+   - Ne mute jamais les gabarits sources du dépôt ; sert d'outil d'exploration, de test en direct (*Studio Live*) et de vulgarisation visuelle.
+
 ## Archive
 
 `archive/v1/` est l'arbre de `main` au moment de la branche. Il n'est pas dans la CI de contenu actif : les widgets distants y restent comme trace. Le remettre dans le catalogue signifie le réécrire au format ci-dessus.

@@ -10,19 +10,30 @@ Vingt-deux gabarits thématiques (AI, Cyberpunk, SRE, Mobile, Frontend, Audio DS
 
 Il faut Node >= 20. Aucun `npm install`.
 
-### 1. Assistant interactif (Recommandé)
+### 1. Application Web Marketplace (Recommandé pour explorer)
+
+Lancez l'interface Marketplace complète en local avec le serveur natif (0 dépendance), conçue selon la charte *v0 by Vercel (A Machinist's Blueprint)* :
+
+```bash
+npm run web:serve
+# ou : node tools/serve.js
+```
+
+Ouvrez `http://localhost:3002` pour explorer les 22 gabarits par archétype visuel, tester votre pseudo GitHub en direct dans le Studio Live, et copier vos README et commandes en un clic.
+
+### 2. Assistant interactif CLI
 
 ```bash
 npx readmy init
 ```
 
-### 2. Adaptation directe d'un profil GitHub public
+### 3. Adaptation directe d'un profil GitHub public
 
 ```bash
 node cli/readmy.js adapt --github <identifiant> --template 003-ai-engineer --out ./mon-profil
 ```
 
-### 3. Rendu local manuel
+### 4. Rendu local manuel
 
 ```bash
 node cli/readmy.js render --template 014-neon-command-center --out ./mon-profil
@@ -69,6 +80,7 @@ Les profils statiques risquent de devenir obsolètes si vos étoiles ou vos dép
 
 ## Carte du dépôt
 
+- [web/](web/) — Application Web Marketplace & Showcase (SPA native, studio live, charte v0 by Vercel — A Machinist's Blueprint)
 - [ARCHITECTURE.md](ARCHITECTURE.md) — données, thèmes, composants, skill, CLI
 - Contrôle d'unicité visuelle : `node cli/readmy.js visual-audit` (également inclus dans `validate`)
 - [AUDIT_SANS_HYPOCRISIE.md](AUDIT_SANS_HYPOCRISIE.md) — audit critique sans complaisance et vérités techniques
