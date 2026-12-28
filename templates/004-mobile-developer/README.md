@@ -1,4 +1,4 @@
-<!-- readmy:template=004-mobile-developer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,metrics@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=004-mobile-developer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,projects@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,metrics@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -11,25 +11,12 @@
 <!-- section:organization omitted : missing field -->
 <!-- section:location omitted : missing field -->
 
-<table width="100%">
+<h2>Projects</h2>
+<table>
+<thead><tr><th>Project</th><th>Description</th><th>Language</th><th>Stars</th></tr></thead>
 <tbody>
-  <tr>
-    <td width="33%" align="center">
-      <code>APP STORE RATING</code><br/>
-      <h4>4.9 ★ (84k)</h4>
-      <p><strong>App Store Rating</strong><br/><small>Swift &amp; SwiftUI</small></p>
-    </td>
-    <td width="33%" align="center">
-      <code>GOOGLE PLAY RATING</code><br/>
-      <h4>4.8 ★ (120k)</h4>
-      <p><strong>Google Play Rating</strong><br/><small>Kotlin &amp; Compose</small></p>
-    </td>
-    <td width="33%" align="center">
-      <code>CRASH-FREE USERS</code><br/>
-      <h4>99.94%</h4>
-      <p><strong>Crash-Free Users</strong><br/><small>3.4M+ Monthly Active Users</small></p>
-    </td>
-  </tr>
+<tr><td><a href="https://github.com/example-user/pulseflow-ios">PulseFlow-iOS</a></td><td>Native iOS vitals telemetry application with Apple HealthKit background sync and real-time ECG analysis.</td><td>Swift</td><td>2450</td></tr>
+<tr><td><a href="https://github.com/example-user/omnipay-android">OmniPay-Terminal</a></td><td>Point-of-sale Android application with NFC Tap-to-Pay hardware daemon and offline transaction queue.</td><td>Kotlin</td><td>1980</td></tr>
 </tbody>
 </table>
 
@@ -54,19 +41,23 @@
 </tbody>
 </table>
 
-<h2>Projects</h2>
 <table width="100%">
 <tbody>
   <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/pulseflow-ios">PulseFlow-iOS</a></h3>
-      <p>Native iOS vitals telemetry application with Apple HealthKit background sync and real-time ECG analysis.</p>
-      <p><sub> · <code>Swift</code> · ★ 2450</sub></p>
+    <td width="33%" align="center">
+      <code>APP STORE RATING</code><br/>
+      <h4>4.9 ★ (84k)</h4>
+      <p><strong>App Store Rating</strong><br/><small>Swift &amp; SwiftUI</small></p>
     </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/omnipay-android">OmniPay-Terminal</a></h3>
-      <p>Point-of-sale Android application with NFC Tap-to-Pay hardware daemon and offline transaction queue.</p>
-      <p><sub> · <code>Kotlin</code> · ★ 1980</sub></p>
+    <td width="33%" align="center">
+      <code>GOOGLE PLAY RATING</code><br/>
+      <h4>4.8 ★ (120k)</h4>
+      <p><strong>Google Play Rating</strong><br/><small>Kotlin &amp; Compose</small></p>
+    </td>
+    <td width="33%" align="center">
+      <code>CRASH-FREE USERS</code><br/>
+      <h4>99.94%</h4>
+      <p><strong>Crash-Free Users</strong><br/><small>3.4M+ Monthly Active Users</small></p>
     </td>
   </tr>
 </tbody>

@@ -1,4 +1,4 @@
-<!-- readmy:template=034-audio-synth-rack;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=034-audio-synth-rack;version=2.0.0;components=banner@2.0.0,identity@2.0.0,stack@2.0.0,tech-badges@2.0.0,prose@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -11,21 +11,6 @@
 <!-- section:organization omitted : missing field -->
 <!-- section:location omitted : missing field -->
 
-<h2>Eurorack Modular Signal Chain (19" Rack 3U 84HP)</h2>
-<pre><code>[OSC 1: Sawtooth] ──▶ [Ladder Filter 24dB] ──▶ [VCA / ADSR] ──▶ [Stereo Delay] ──▶ OUT L/R
-       ◎ FREQ                  ◎ CUTOFF               ◎ LEVEL           ◎ FEEDBACK
-      [○] V/OCT               [○] CV IN              [○] GATE          [○] SYNC IN</code></pre>
-<h2>Overview</h2>
-<p>I build hybrid analog/digital Eurorack modules, algorithmic reverb models, and real-time audio plugins.</p>
-<p>Fixed-point digital signal processing, non-linear physical filter modeling, and jitter-free SIMD vectorization.</p>
-
-<h2>Technologies</h2>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
-  <img alt="Tech Stack: JUCE, FAUST, C++23, PureData, STM32 ARM Cortex-M7, Daisy Seed, KiCad, Eurorack" src="./assets/tech-badges-light.svg" />
-</picture>
-
 <h2>Module Bay Specifications</h2>
 <table width="100%">
 <thead><tr><th>Module Bay</th><th>Hardware Spec</th><th>Patch Status</th></tr></thead>
@@ -36,21 +21,27 @@
 </tbody>
 </table>
 
+<h2>Technologies</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
+  <img alt="Tech Stack: JUCE, FAUST, C++23, PureData, STM32 ARM Cortex-M7, Daisy Seed, KiCad, Eurorack" src="./assets/tech-badges-light.svg" />
+</picture>
+
+<h2>Eurorack Modular Signal Chain (19" Rack 3U 84HP)</h2>
+<pre><code>[OSC 1: Sawtooth] ──▶ [Ladder Filter 24dB] ──▶ [VCA / ADSR] ──▶ [Stereo Delay] ──▶ OUT L/R
+       ◎ FREQ                  ◎ CUTOFF               ◎ LEVEL           ◎ FEEDBACK
+      [○] V/OCT               [○] CV IN              [○] GATE          [○] SYNC IN</code></pre>
+<h2>Overview</h2>
+<p>I build hybrid analog/digital Eurorack modules, algorithmic reverb models, and real-time audio plugins.</p>
+<p>Fixed-point digital signal processing, non-linear physical filter modeling, and jitter-free SIMD vectorization.</p>
+
 <h2>Projects</h2>
-<table width="100%">
+<table>
+<thead><tr><th>Project</th><th>Description</th><th>Language</th><th>Stars</th></tr></thead>
 <tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/resonator-core">Resonator-Core</a></h3>
-      <p>Physical modal resonator modeling engine with sub-12-microsecond sample loop latency.</p>
-      <p><sub> · <code>C++</code> · ★ 960</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/polymorph">Polymorph-Synth</a></h3>
-      <p>Vector wavetable synthesizer featuring real-time granular synthesis engine.</p>
-      <p><sub> · <code>Rust</code> · ★ 1340</sub></p>
-    </td>
-  </tr>
+<tr><td><a href="https://github.com/example-user/resonator-core">Resonator-Core</a></td><td>Physical modal resonator modeling engine with sub-12-microsecond sample loop latency.</td><td>C++</td><td>960</td></tr>
+<tr><td><a href="https://github.com/example-user/polymorph">Polymorph-Synth</a></td><td>Vector wavetable synthesizer featuring real-time granular synthesis engine.</td><td>Rust</td><td>1340</td></tr>
 </tbody>
 </table>
 

@@ -6,7 +6,7 @@ audiences:
   - creator
   - professional
 theme: ink
-banner: terminal
+banner: sheet
 projects: list
 components:
   - banner

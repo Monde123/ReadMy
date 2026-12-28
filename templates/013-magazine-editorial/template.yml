@@ -6,8 +6,8 @@ audiences:
   - author
   - designer
 theme: paper
-banner: masthead
-projects: list
+banner: terminal
+projects: table
 components:
   - banner
   - identity

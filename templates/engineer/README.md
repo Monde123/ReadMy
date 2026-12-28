@@ -45,20 +45,11 @@
 </ul>
 
 <h2>Projects</h2>
-<table width="100%">
+<table>
+<thead><tr><th>Project</th><th>Description</th><th>Language</th></tr></thead>
 <tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/quai">Quai</a></h3>
-      <p>Migration orchestrator with explicit circuit-breaker shutdown.</p>
-      <p><sub> · <code>Go</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/balise">Balise</a></h3>
-      <p>Latency telemetry probes for internal queues.</p>
-      <p><sub> · <code>Python</code></sub></p>
-    </td>
-  </tr>
+<tr><td><a href="https://github.com/example-user/quai">Quai</a></td><td>Migration orchestrator with explicit circuit-breaker shutdown.</td><td>Go</td></tr>
+<tr><td><a href="https://github.com/example-user/balise">Balise</a></td><td>Latency telemetry probes for internal queues.</td><td>Python</td></tr>
 </tbody>
 </table>
 

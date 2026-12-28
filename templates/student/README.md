@@ -1,4 +1,4 @@
-<!-- readmy:template=student;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,checklist@2.0.0,projects@2.0.0,tech-badges@2.0.0,stack@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=student;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,projects@2.0.0,checklist@2.0.0,stack@2.0.0,tech-badges@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -15,6 +15,11 @@
 <p>I learn computer systems by shipping small, readable programs.</p>
 <p>This semester: networking fundamentals, test suites, and internship placement.</p>
 
+<h2>Projects</h2>
+<ul>
+<li><a href="https://github.com/example-user/boussole">Boussole</a> — Lightweight HTTP status introspection client. · Python</li>
+</ul>
+
 <h2>Learning Curriculum &amp; Mastery Quests</h2>
 <ul>
 <li><strong>[x]</strong> <code>done</code> — Complete networking systems coursework</li>
@@ -22,9 +27,9 @@
 <li><strong>[ ]</strong> <code>planned</code> — Present final capstone engineering project</li>
 </ul>
 
-<h2>Projects</h2>
+<h2>Stack</h2>
 <ul>
-<li><a href="https://github.com/example-user/boussole">Boussole</a> — Lightweight HTTP status introspection client. · Python</li>
+<li><strong>Languages</strong> — Python, JavaScript</li>
 </ul>
 
 <h2>Technologies</h2>
@@ -33,11 +38,6 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
   <img alt="Tech Stack: Python, JavaScript" src="./assets/tech-badges-light.svg" />
 </picture>
-
-<h2>Stack</h2>
-<ul>
-<li><strong>Languages</strong> — Python, JavaScript</li>
-</ul>
 
 <h2>Links</h2>
 <p><a href="https://github.com/example-user">GitHub</a> · <a href="https://example.com/lina-cv">Resume</a></p>

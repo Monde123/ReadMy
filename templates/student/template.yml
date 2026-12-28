@@ -6,16 +6,16 @@ audiences:
   - student
   - beginner
 theme: paper
-banner: masthead
+banner: retro-ascii
 projects: list
 components:
   - banner
   - identity
   - prose
-  - checklist
   - projects
-  - tech-badges
+  - checklist
   - stack
+  - tech-badges
   - links
   - colophon
 requires:

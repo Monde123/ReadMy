@@ -6,14 +6,14 @@ audiences:
   - creator
   - audio
 theme: ink
-banner: blueprint
-projects: cards
+banner: retro-ascii
+projects: table
 components:
   - banner
   - identity
-  - prose
-  - tech-badges
   - stack
+  - tech-badges
+  - prose
   - projects
   - principles
   - links

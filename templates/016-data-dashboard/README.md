@@ -57,22 +57,10 @@
 </ul>
 
 <h2>Projects</h2>
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/flink-sink">Flink-Delta-Sink</a></h3>
-      <p>High-performance Flink connector for zero-compaction streaming ingestion into Iceberg tables.</p>
-      <p><sub> · <code>Java</code> · ★ 1290</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/ch-proxy">Fast-ClickHouse-Proxy</a></h3>
-      <p>Load-balancing and analytical query caching proxy with concurrent query deduplication.</p>
-      <p><sub> · <code>Go</code> · ★ 870</sub></p>
-    </td>
-  </tr>
-</tbody>
-</table>
+<ul>
+<li><a href="https://github.com/example-user/flink-sink">Flink-Delta-Sink</a> — High-performance Flink connector for zero-compaction streaming ingestion into Iceberg tables. · Java · 1290 stars</li>
+<li><a href="https://github.com/example-user/ch-proxy">Fast-ClickHouse-Proxy</a> — Load-balancing and analytical query caching proxy with concurrent query deduplication. · Go · 870 stars</li>
+</ul>
 
 <h2>Principles</h2>
 <ul>

@@ -1,4 +1,4 @@
-<!-- readmy:template=security;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,principles@2.0.0,projects@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=security;version=2.0.0;components=banner@2.0.0,identity@2.0.0,projects@2.0.0,prose@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -8,6 +8,12 @@
 
 <h1>Léa Fischer</h1>
 <p>🛡️ Defensive Engineering &amp; Infrastructure Hardening</p>
+
+<h2>Projects</h2>
+<ul>
+<li><a href="https://github.com/example-user/garde-fou">Garde-fou</a> — Blocks registry publication if known credential patterns are detected. · Go</li>
+<li><a href="https://github.com/example-user/dependances">Dependances</a> — Audits direct dependencies and surface licenses. · Python</li>
+</ul>
 
 <h2>Defensive Posture &amp; Compliance Ledger</h2>
 <table width="100%">
@@ -27,12 +33,6 @@
 <li>Every vulnerability report receives an acknowledgment, then a fix timeline.</li>
 <li>Secrets belong neither in source control nor in profile READMEs.</li>
 <li>Every security fix must include a regression test that previously failed.</li>
-</ul>
-
-<h2>Projects</h2>
-<ul>
-<li><a href="https://github.com/example-user/garde-fou">Garde-fou</a> — Blocks registry publication if known credential patterns are detected. · Go</li>
-<li><a href="https://github.com/example-user/dependances">Dependances</a> — Audits direct dependencies and surface licenses. · Python</li>
 </ul>
 
 <h2>Links</h2>

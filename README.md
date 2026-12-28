@@ -70,6 +70,7 @@ Les profils statiques risquent de devenir obsolètes si vos étoiles ou vos dép
 ## Carte du dépôt
 
 - [ARCHITECTURE.md](ARCHITECTURE.md) — données, thèmes, composants, skill, CLI
+- Contrôle d'unicité visuelle : `node cli/readmy.js visual-audit` (également inclus dans `validate`)
 - [AUDIT_SANS_HYPOCRISIE.md](AUDIT_SANS_HYPOCRISIE.md) — audit critique sans complaisance et vérités techniques
 - [COMPETITIVE_AND_TEST_ANALYSIS.md](COMPETITIVE_AND_TEST_ANALYSIS.md) — benchmark comparatif vs github-readme-stats, metrics, snk
 - [CONTRIBUTING.md](CONTRIBUTING.md) — ajouter un gabarit

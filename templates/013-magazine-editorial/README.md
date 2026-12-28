@@ -24,10 +24,13 @@
 </ol>
 
 <h2>Projects</h2>
-<ul>
-<li><a href="https://github.com/example-user/gazette">Gazette-OpenSource</a> — Minimalist static publishing engine prioritizing system fonts and digital ink aesthetics. · HTML · 640 stars</li>
-<li><a href="https://github.com/example-user/manifeste">Manifeste-Sobriete</a> — Collaborative essays on the longevity and preservation of software tools. · Markdown · 1200 stars</li>
-</ul>
+<table>
+<thead><tr><th>Project</th><th>Description</th><th>Language</th><th>Stars</th></tr></thead>
+<tbody>
+<tr><td><a href="https://github.com/example-user/gazette">Gazette-OpenSource</a></td><td>Minimalist static publishing engine prioritizing system fonts and digital ink aesthetics.</td><td>HTML</td><td>640</td></tr>
+<tr><td><a href="https://github.com/example-user/manifeste">Manifeste-Sobriete</a></td><td>Collaborative essays on the longevity and preservation of software tools.</td><td>Markdown</td><td>1200</td></tr>
+</tbody>
+</table>
 
 <h2>Principles</h2>
 <ul>

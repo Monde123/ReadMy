@@ -1,4 +1,4 @@
-<!-- readmy:template=founder;version=2.0.0;components=banner@2.0.0,identity@2.0.0,pitch@2.0.0,projects@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=founder;version=2.0.0;components=banner@2.0.0,identity@2.0.0,projects@2.0.0,pitch@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -10,6 +10,20 @@
 <p>Founder &amp; Product Engineer</p>
 <!-- section:organization omitted : missing field -->
 <!-- section:location omitted : missing field -->
+
+<h2>Projects</h2>
+<table width="100%">
+<tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/example-user/seance">Seance</a></h3>
+      <p>Structured plain-text specification for team decisions.</p>
+      <p><sub> · <code>TypeScript</code></sub></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</tbody>
+</table>
 
 <h2>The Founder Manifesto</h2>
 <table width="100%">
@@ -30,11 +44,6 @@
   </tr>
 </tbody>
 </table>
-
-<h2>Projects</h2>
-<ul>
-<li><a href="https://github.com/example-user/seance">Seance</a> — Structured plain-text specification for team decisions. · TypeScript</li>
-</ul>
 
 <h2>Links</h2>
 <p><a href="https://github.com/example-user">GitHub</a> · <a href="https://example.com/seance">Product</a></p>

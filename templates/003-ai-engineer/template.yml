@@ -5,16 +5,16 @@ summary: "High-performance profile for machine learning systems, distributed tra
 audiences:
   - professional
   - researcher
-theme: ink
-banner: cyber-hud
+theme: signal
+banner: terminal
 projects: cards
 components:
   - banner
   - identity
   - prose
-  - tech-badges
-  - stack
   - projects
+  - stack
+  - tech-badges
   - principles
   - links
   - colophon

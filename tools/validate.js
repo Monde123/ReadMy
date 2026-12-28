@@ -7,6 +7,7 @@ import { renderTemplate } from "../lib/render.js";
 import { contrastRatio, assertTextContrast } from "../lib/contrast.js";
 import { assertWellFormedXml } from "../lib/xml.js";
 import { ReadMyError } from "../lib/errors.js";
+import { analyzeVisualUniqueness } from "../lib/visual-audit.js";
 
 const FORBIDDEN_HOSTS = [
   "img.shields.io",
@@ -57,6 +58,12 @@ function relativeLinks(file, text) {
 
 export function validateRepo(root = repoRoot()) {
   const errors = [];
+  const visualAudit = analyzeVisualUniqueness(root);
+  for (const conflict of visualAudit.conflicts) {
+    errors.push(
+      `VISUAL_DUPLICATE: ${conflict.first} / ${conflict.second} (${(conflict.similarity * 100).toFixed(1)}% similarity; threshold ${(visualAudit.threshold * 100).toFixed(0)}%)`,
+    );
+  }
   const tokens = loadTokens(root);
   const registry = loadRegistry(root);
   const pairs = [];

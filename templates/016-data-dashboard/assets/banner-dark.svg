@@ -3,21 +3,21 @@
   <title>Roman Kowalski — Staff Data Streaming &amp; OLAP Platform Engineer</title>
   <defs>
     <style>
-      @keyframes reticle-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-      .reticle-pulse { animation: reticle-pulse 2s infinite ease-in-out; }
+      @keyframes blink { 0%, 49% { opacity: 0.9; } 50%, 100% { opacity: 0; } }
+      .cursor-blink { animation: blink 1s infinite; }
     </style>
-    <pattern id="scanlines" width="10" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="2" x2="10" y2="2" stroke="#30363d" stroke-width="0.5" opacity="0.3"/>
-    </pattern>
+    <filter id="shadow" x="-2%" y="-2%" width="104%" height="108%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.15"/>
+    </filter>
   </defs>
-  <rect width="880" height="140" fill="#010409"/>
-  <rect width="880" height="140" fill="url(#scanlines)"/>
-  <polygon points="16,34 34,16 846,16 864,34 864,122 846,140 16,140" fill="none" stroke="#f0f6fc" stroke-width="1.5"/>
-  <rect x="24" y="24" width="6" height="6" fill="#f0f6fc"/>
-  <text x="38" y="30" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">HUD // NODE-ALPHA // SECTOR-07</text>
-  <text x="840" y="30" text-anchor="end" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">DEFCON 5 · ONLINE</text>
-  <text x="36" y="64" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Roman Kowalski</text>
-  <text x="36" y="98" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">&gt; Staff Data Streaming &amp; OLAP Platform Engineer</text>
-  <line x1="36" y1="118" x2="844" y2="118" stroke="#30363d" stroke-width="1"/>
-  <circle class="reticle-pulse" cx="830" cy="118" r="4" fill="#f0f6fc"/>
+  <rect width="880" height="140" fill="#1c1424"/>
+  <rect x="16" y="16" width="848" height="108" rx="8" fill="#1c1424" stroke="#4c1d95" stroke-width="1.5" filter="url(#shadow)"/>
+  <line x1="16" y1="46" x2="864" y2="46" stroke="#4c1d95" stroke-width="1"/>
+  <circle cx="36" cy="31" r="5" fill="#ff5f56"/>
+  <circle cx="52" cy="31" r="5" fill="#ffbd2e"/>
+  <circle cx="68" cy="31" r="5" fill="#27c93f"/>
+  <text x="440" y="35" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">bash — 80x24</text>
+  <text x="36" y="74" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold">$ whoami</text>
+  <text x="36" y="100" fill="#f3e8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Roman Kowalski — Staff Data Streaming &amp;amp; OLAP Platform Engineer</text>
+  <rect class="cursor-blink" x="836" y="90" width="8" height="12" fill="#d8b4fe" opacity="0.8"/>
 </svg>

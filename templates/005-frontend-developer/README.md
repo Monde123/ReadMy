@@ -1,4 +1,4 @@
-<!-- readmy:template=005-frontend-developer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,metrics@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=005-frontend-developer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,projects@2.0.0,tech-badges@2.0.0,stack@2.0.0,metrics@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -11,38 +11,9 @@
 <!-- section:organization omitted : missing field -->
 <p>Stockholm, Sweden</p>
 
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="33%" align="center">
-      <h4>100 / 100</h4>
-      <p><strong>Lighthouse Score</strong><br/><small>Perfect Web Vitals</small></p>
-    </td>
-    <td width="33%" align="center">
-      <h4>&lt; 38kb gzip</h4>
-      <p><strong>Bundle Budget</strong><br/><small>Zero-Runtime Tokens</small></p>
-    </td>
-    <td width="33%" align="center">
-      <h4>INP &lt; 40ms</h4>
-      <p><strong>Interaction Latency</strong><br/><small>120 FPS Spring Motion</small></p>
-    </td>
-  </tr>
-</tbody>
-</table>
-
 <h2>Overview</h2>
 <p>I bridge the boundary between product design tokens and production-grade frontend infrastructure. Interfaces should feel immediate before they feel complex.</p>
 <p>Zero-runtime CSS token engines, headless accessibility primitives, micro-animations tuned to natural spring physics, and WCAG AAA compliance.</p>
-
-<h2>Technologies</h2>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
-  <img alt="Tech Stack: React, Next.js, TypeScript, Vue, Tailwind, CSS, Svelte, Figma" src="./assets/tech-badges-light.svg" />
-</picture>
-
-<h2>Frontend Engineering Stack</h2>
-<p><kbd>React</kbd> · <kbd>Next.js</kbd> · <kbd>TypeScript</kbd> · <kbd>Vue</kbd> · <kbd>Tailwind</kbd> · <kbd>CSS</kbd> · <kbd>Svelte</kbd> · <kbd>Figma</kbd></p>
 
 <h2>Bento Architecture &amp; Component Systems</h2>
 <table width="100%">
@@ -73,6 +44,35 @@
       <h3>🚀 <a href="https://github.com/example-user/command-palette">Command-Palette-Primitive</a></h3>
       <p>Ultra-lightweight keyboard-driven shortcut dialog with fuzzy matching and ARIA combobox pattern.</p>
       <p><kbd>JavaScript</kbd> <kbd>Headless UI</kbd> · ★ 1850</p>
+    </td>
+  </tr>
+</tbody>
+</table>
+
+<h2>Technologies</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
+  <img alt="Tech Stack: React, Next.js, TypeScript, Vue, Tailwind, CSS, Svelte, Figma" src="./assets/tech-badges-light.svg" />
+</picture>
+
+<h2>Frontend Engineering Stack</h2>
+<p><kbd>React</kbd> · <kbd>Next.js</kbd> · <kbd>TypeScript</kbd> · <kbd>Vue</kbd> · <kbd>Tailwind</kbd> · <kbd>CSS</kbd> · <kbd>Svelte</kbd> · <kbd>Figma</kbd></p>
+
+<table width="100%">
+<tbody>
+  <tr>
+    <td width="33%" align="center">
+      <h4>100 / 100</h4>
+      <p><strong>Lighthouse Score</strong><br/><small>Perfect Web Vitals</small></p>
+    </td>
+    <td width="33%" align="center">
+      <h4>&lt; 38kb gzip</h4>
+      <p><strong>Bundle Budget</strong><br/><small>Zero-Runtime Tokens</small></p>
+    </td>
+    <td width="33%" align="center">
+      <h4>INP &lt; 40ms</h4>
+      <p><strong>Interaction Latency</strong><br/><small>120 FPS Spring Motion</small></p>
     </td>
   </tr>
 </tbody>

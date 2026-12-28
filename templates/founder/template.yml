@@ -5,14 +5,14 @@ summary: "Problem, offer, and proof without fabricated metrics."
 audiences:
   - creator
   - professional
-theme: signal
-banner: rule
-projects: list
+theme: violet
+banner: retro-ascii
+projects: cards
 components:
   - banner
   - identity
-  - pitch
   - projects
+  - pitch
   - links
   - colophon
 requires:

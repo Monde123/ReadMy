@@ -2,16 +2,22 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
   <title>Awa Ndiaye — Systems Engineer</title>
   <defs>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#30363d" stroke-width="0.75" opacity="0.4"/>
+    <style>
+      @keyframes reticle-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+      .reticle-pulse { animation: reticle-pulse 2s infinite ease-in-out; }
+    </style>
+    <pattern id="scanlines" width="10" height="4" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="2" x2="10" y2="2" stroke="#7c2d12" stroke-width="0.5" opacity="0.3"/>
     </pattern>
   </defs>
-  <rect width="880" height="140" fill="#0d1117"/>
-  <rect width="880" height="140" fill="url(#grid)"/>
-  <rect x="36" y="24" width="8" height="8" fill="#79c0ff"/>
-  <text x="54" y="32" fill="#9198a1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" letter-spacing="1.5">PROFILE // LOCAL SVG</text>
-  <text x="36" y="60" fill="#e6edf3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="bold">Awa Ndiaye</text>
-  <text x="36" y="94" fill="#9198a1" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">Systems Engineer</text>
-  <line x1="36" y1="116" x2="844" y2="116" stroke="#79c0ff" stroke-width="3"/>
-  <line x1="36" y1="122" x2="200" y2="122" stroke="#30363d" stroke-width="1.5"/>
+  <rect width="880" height="140" fill="#1c1410"/>
+  <rect width="880" height="140" fill="url(#scanlines)"/>
+  <polygon points="16,34 34,16 846,16 864,34 864,122 846,140 16,140" fill="none" stroke="#fdba74" stroke-width="1.5"/>
+  <rect x="24" y="24" width="6" height="6" fill="#fdba74"/>
+  <text x="38" y="30" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">HUD // NODE-ALPHA // SECTOR-07</text>
+  <text x="840" y="30" text-anchor="end" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">DEFCON 5 · ONLINE</text>
+  <text x="36" y="64" fill="#ffedd5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Awa Ndiaye</text>
+  <text x="36" y="98" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">&gt; Systems Engineer</text>
+  <line x1="36" y1="118" x2="844" y2="118" stroke="#7c2d12" stroke-width="1"/>
+  <circle class="reticle-pulse" cx="830" cy="118" r="4" fill="#fdba74"/>
 </svg>

@@ -1,4 +1,4 @@
-<!-- readmy:template=036-fintech-saas-builder;version=2.0.0;components=banner@2.0.0,identity@2.0.0,metrics@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=036-fintech-saas-builder;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,projects@2.0.0,metrics@2.0.0,stack@2.0.0,tech-badges@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -13,6 +13,28 @@ SETTLEMENT TOLERANCE: ZERO FLOATING-POINT ERRORS (INTEGER-ONLY PRECISION)
 ================================================================================</code></pre>
 <h1>Mathieu Valadier</h1>
 <p>Lead Financial Systems Architect</p>
+
+<h2>Overview</h2>
+<p>I build immutable double-entry ledger platforms, mission-critical payment gateways, and automated reconciliation pipelines.</p>
+<p>Strict financial idempotency, distributed consensus, and real-time ledger fraud anomaly detection.</p>
+
+<h2>Projects</h2>
+<table width="100%">
+<tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/example-user/immutable-ledger">Immutable-Ledger-Core</a></h3>
+      <p>Double-entry transactional ledger with ACID guarantees and continuous cryptographic audit logs.</p>
+      <p><sub> · <code>Go</code> · 1850 stars</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/example-user/settlement-engine">Settlement-Engine</a></h3>
+      <p>Automated multi-currency bank reconciliation engine processing 100k records/min without ledger drift.</p>
+      <p><sub> · <code>Rust</code> · 1420 stars</sub></p>
+    </td>
+  </tr>
+</tbody>
+</table>
 
 <table width="100%">
 <tbody>
@@ -41,9 +63,11 @@ SETTLEMENT TOLERANCE: ZERO FLOATING-POINT ERRORS (INTEGER-ONLY PRECISION)
 </tbody>
 </table>
 
-<h2>Overview</h2>
-<p>I build immutable double-entry ledger platforms, mission-critical payment gateways, and automated reconciliation pipelines.</p>
-<p>Strict financial idempotency, distributed consensus, and real-time ledger fraud anomaly detection.</p>
+<h2>Stack</h2>
+<ul>
+<li><strong>Core Ledger</strong> — PostgreSQL, TigerBeetle, Kafka, Go</li>
+<li><strong>Banking Protocols</strong> — ISO 20022, SEPA Instant, SWIFT, Open Banking API</li>
+</ul>
 
 <h2>Technologies</h2>
 <picture>
@@ -51,30 +75,6 @@ SETTLEMENT TOLERANCE: ZERO FLOATING-POINT ERRORS (INTEGER-ONLY PRECISION)
   <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
   <img alt="Tech Stack: PostgreSQL, TigerBeetle, Kafka, Go, ISO 20022, SEPA Instant, SWIFT, Open Banking API" src="./assets/tech-badges-light.svg" />
 </picture>
-
-<h2>Stack</h2>
-<ul>
-<li><strong>Core Ledger</strong> — PostgreSQL, TigerBeetle, Kafka, Go</li>
-<li><strong>Banking Protocols</strong> — ISO 20022, SEPA Instant, SWIFT, Open Banking API</li>
-</ul>
-
-<h2>Projects</h2>
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/immutable-ledger">Immutable-Ledger-Core</a></h3>
-      <p>Double-entry transactional ledger with ACID guarantees and continuous cryptographic audit logs.</p>
-      <p><sub> · <code>Go</code> · ★ 1850</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/settlement-engine">Settlement-Engine</a></h3>
-      <p>Automated multi-currency bank reconciliation engine processing 100k records/min without ledger drift.</p>
-      <p><sub> · <code>Rust</code> · ★ 1420</sub></p>
-    </td>
-  </tr>
-</tbody>
-</table>
 
 <h2>Principles</h2>
 <ul>

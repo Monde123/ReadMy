@@ -1,4 +1,4 @@
-<!-- readmy:template=031-cyberpunk-netrunner;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,projects@2.0.0,checklist@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=031-cyberpunk-netrunner;version=2.0.0;components=banner@2.0.0,identity@2.0.0,projects@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,checklist@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -26,6 +26,24 @@
 <h1>Vektor // 0xNULL</h1>
 <p>Offensive Security Specialist &amp; Cyberware Builder</p>
 
+<h2>Exploits &amp; System Penetrations</h2>
+<table width="100%">
+<tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><code>[ROOTKIT]</code> <a href="https://github.com/example-user/ghost-firmware">GhostInTheFirmware</a></h3>
+      <blockquote>Emulation and fuzzing framework for bare-metal UEFI/ARM vendor firmwares.</blockquote>
+      <p><sub> · <code>C</code> · ★ 1250 · <code>DEFCON_TALK_VERIFIED</code></sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><code>[DAEMON]</code> <a href="https://github.com/example-user/blackice">BlackICE-Detector</a></h3>
+      <blockquote>Passive intrusion detection probe intercepting anomalies across CAN and SPI buses.</blockquote>
+      <p><sub> · <code>Rust</code> · ★ 890 · <code>HARDWARE_VERIFIED</code></sub></p>
+    </td>
+  </tr>
+</tbody>
+</table>
+
 <h2>Deck Initialization &amp; Vectors</h2>
 <blockquote>Specialized in firmware reverse engineering, low-level hardware bus introspection, and software-defined radio analysis.</blockquote>
 <p><code>&gt;&gt; VECTORS:</code> Memory isolation bypasses, glitch fault injection, and physical side-channel leak analysis.</p>
@@ -44,24 +62,6 @@
   <tr>
     <td valign="top"><code>Ghidra</code> · <code>Radare2</code> · <code>IDA Pro</code> · <code>QEMU</code></td>
     <td valign="top"><code>HackRF One</code> · <code>Bus Pirate</code> · <code>Flipper Zero</code> · <code>JTAGulator</code></td>
-  </tr>
-</tbody>
-</table>
-
-<h2>Exploits &amp; System Penetrations</h2>
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><code>[ROOTKIT]</code> <a href="https://github.com/example-user/ghost-firmware">GhostInTheFirmware</a></h3>
-      <blockquote>Emulation and fuzzing framework for bare-metal UEFI/ARM vendor firmwares.</blockquote>
-      <p><sub> · <code>C</code> · ★ 1250 · <code>DEFCON_TALK_VERIFIED</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><code>[DAEMON]</code> <a href="https://github.com/example-user/blackice">BlackICE-Detector</a></h3>
-      <blockquote>Passive intrusion detection probe intercepting anomalies across CAN and SPI buses.</blockquote>
-      <p><sub> · <code>Rust</code> · ★ 890 · <code>HARDWARE_VERIFIED</code></sub></p>
-    </td>
   </tr>
 </tbody>
 </table>
