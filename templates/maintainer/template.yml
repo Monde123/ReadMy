@@ -6,14 +6,14 @@ audiences:
   - professional
   - creator
 theme: ink
-banner: sheet
-projects: table
+banner: masthead
+projects: cards
 components:
   - banner
   - identity
-  - prose
-  - principles
   - projects
+  - principles
+  - prose
   - links
   - colophon
 requires:

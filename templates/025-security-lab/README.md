@@ -1,4 +1,4 @@
-<!-- readmy:template=025-security-lab;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,tech-badges@2.0.0,checklist@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=025-security-lab;version=2.0.0;components=banner@2.0.0,identity@2.0.0,tech-badges@2.0.0,prose@2.0.0,projects@2.0.0,checklist@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -10,6 +10,13 @@
 <p>Principal Vulnerability Researcher &amp; Red Team Operator</p>
 <!-- section:organization omitted : missing field -->
 <!-- section:location omitted : missing field -->
+
+<h2>Technologies</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
+  <img alt="Tech Stack: Linux, Kubernetes, Go, C, Python" src="./assets/tech-badges-light.svg" />
+</picture>
 
 <h2>Security Advisory Matrix</h2>
 <table width="100%">
@@ -24,12 +31,11 @@
 <p>I hunt authentication logic bypasses, memory safety vulnerabilities, and cloud privilege escalation vectors.</p>
 <p>Multi-tenant Kubernetes security reviews, SELinux/AppArmor enforcement, and coordinated CVE disclosures.</p>
 
-<h2>Technologies</h2>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
-  <img alt="Tech Stack: Linux, Kubernetes, Go, C, Python" src="./assets/tech-badges-light.svg" />
-</picture>
+<h2>Projects</h2>
+<ul>
+<li><a href="https://github.com/example-user/kube-hardener">Kube-Hardener</a> — Automated CIS benchmark policy audit engine with remediation hooks. · Go · 2150 stars</li>
+<li><a href="https://github.com/example-user/mem-fuzzer">Memory-Fuzzer-Lite</a> — Coverage-guided binary protocol fuzzer without heavy binary instrumentation. · C · 1680 stars</li>
+</ul>
 
 <h2>Roadmap</h2>
 <ul>
@@ -37,15 +43,6 @@
 <li><strong>in progress</strong> — Confidential VM enclave isolation research</li>
 <li><strong>planned</strong> — Container runtime kernel hardening guide publication</li>
 </ul>
-
-<h2>Projects</h2>
-<table>
-<thead><tr><th>Project</th><th>Description</th><th>Language</th><th>Stars</th></tr></thead>
-<tbody>
-<tr><td><a href="https://github.com/example-user/kube-hardener">Kube-Hardener</a></td><td>Automated CIS benchmark policy audit engine with remediation hooks.</td><td>Go</td><td>2150</td></tr>
-<tr><td><a href="https://github.com/example-user/mem-fuzzer">Memory-Fuzzer-Lite</a></td><td>Coverage-guided binary protocol fuzzer without heavy binary instrumentation.</td><td>C</td><td>1680</td></tr>
-</tbody>
-</table>
 
 <h2>Security Governance &amp; PGP Coordination</h2>
 <details>

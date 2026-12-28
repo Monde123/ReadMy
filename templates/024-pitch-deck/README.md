@@ -1,4 +1,4 @@
-<!-- readmy:template=024-pitch-deck;version=2.0.0;components=banner@2.0.0,identity@2.0.0,metrics@2.0.0,pitch@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=024-pitch-deck;version=2.0.0;components=banner@2.0.0,identity@2.0.0,metrics@2.0.0,projects@2.0.0,pitch@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -38,6 +38,12 @@
 </tbody>
 </table>
 
+<h2>Projects</h2>
+<ul>
+<li><a href="https://github.com/example-user/stratos-cli">Stratos-CLI</a> — Command-line interface provisioning reproducible staging sandboxes in 4 seconds. · TypeScript · 2100 stars</li>
+<li><a href="https://github.com/example-user/sandbox-engine">Ephemeral-Sandbox</a> — Lightweight container runtime engine with strict network namespace isolation. · Go · 3450 stars</li>
+</ul>
+
 <h2>Investment Diligence &amp; Thesis</h2>
 <table width="100%">
 <thead><tr><th>The Market Friction</th><th>Our Architectural Solution</th><th>Empirical Validation</th></tr></thead>
@@ -46,24 +52,6 @@
     <td valign="top">Engineering teams lose 30% of their velocity wrestling flaky CI environments and manual staging drift.</td>
     <td valign="top">Stratos delivers instant, ephemeral, and fully isolated testing sandboxes for every pull request with zero configuration.</td>
     <td valign="top">Over 450 production teams compress release cycles from 4 days to 40 minutes, realizing positive ROI in month one.</td>
-  </tr>
-</tbody>
-</table>
-
-<h2>Projects</h2>
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/stratos-cli">Stratos-CLI</a></h3>
-      <p>Command-line interface provisioning reproducible staging sandboxes in 4 seconds.</p>
-      <p><sub> · <code>TypeScript</code> · ★ 2100</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/sandbox-engine">Ephemeral-Sandbox</a></h3>
-      <p>Lightweight container runtime engine with strict network namespace isolation.</p>
-      <p><sub> · <code>Go</code> · ★ 3450</sub></p>
-    </td>
   </tr>
 </tbody>
 </table>

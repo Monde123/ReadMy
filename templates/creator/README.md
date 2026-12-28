@@ -1,4 +1,4 @@
-<!-- readmy:template=creator;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,projects@2.0.0,tech-badges@2.0.0,stack@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=creator;version=2.0.0;components=banner@2.0.0,identity@2.0.0,stack@2.0.0,tech-badges@2.0.0,prose@2.0.0,projects@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -10,6 +10,18 @@
 <p>Interface Designer</p>
 <!-- section:organization omitted : missing field -->
 <!-- section:location omitted : missing field -->
+
+<h2>Stack</h2>
+<ul>
+<li><strong>Tools</strong> — Figma, CSS, TypeScript</li>
+</ul>
+
+<h2>Technologies</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
+  <img alt="Tech Stack: Figma, CSS, TypeScript" src="./assets/tech-badges-light.svg" />
+</picture>
 
 <h2>Overview</h2>
 <p>I prototype clean, readable interfaces before introducing motion.</p>
@@ -32,18 +44,6 @@
   </tr>
 </tbody>
 </table>
-
-<h2>Technologies</h2>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
-  <img alt="Tech Stack: Figma, CSS, TypeScript" src="./assets/tech-badges-light.svg" />
-</picture>
-
-<h2>Stack</h2>
-<ul>
-<li><strong>Tools</strong> — Figma, CSS, TypeScript</li>
-</ul>
 
 <h2>Links</h2>
 <p><a href="https://github.com/example-user">GitHub</a> · <a href="https://example.com/atelier">Portfolio</a></p>

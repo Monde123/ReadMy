@@ -1,4 +1,4 @@
-<!-- readmy:template=maintainer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,principles@2.0.0,projects@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=maintainer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,projects@2.0.0,principles@2.0.0,prose@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -11,17 +11,6 @@
 <!-- section:organization omitted : missing field -->
 <!-- section:location omitted : missing field -->
 
-<h2>Overview</h2>
-<p>I maintain compact libraries and respond promptly to bug reports.</p>
-<p>Triage happens within the week, not across quarters.</p>
-
-<h2>Principles</h2>
-<ul>
-<li>An issue without reproduction remains a question.</li>
-<li>Release notes state breaking changes first.</li>
-<li>Dependency pinning is an explicit choice, not an oversight.</li>
-</ul>
-
 <h2>Open Source Repository Triage &amp; Governance</h2>
 <table width="100%">
 <thead><tr><th>Repository</th><th>Role</th><th>Stars</th><th>Triage Policy</th><th>Status</th></tr></thead>
@@ -30,6 +19,17 @@
   <tr><td><strong><a href="https://github.com/example-user/rebord">rebord</a></strong></td><td><code>Author / Owner</code></td><td>not specified</td><td>Zero breaking changes</td><td align="center">🟢 ACTIVE</td></tr>
 </tbody>
 </table>
+
+<h2>Principles</h2>
+<ul>
+<li>An issue without reproduction remains a question.</li>
+<li>Release notes state breaking changes first.</li>
+<li>Dependency pinning is an explicit choice, not an oversight.</li>
+</ul>
+
+<h2>Overview</h2>
+<p>I maintain compact libraries and respond promptly to bug reports.</p>
+<p>Triage happens within the week, not across quarters.</p>
 
 <h2>Links</h2>
 <p><a href="https://github.com/example-user">GitHub</a> · <a href="https://example.com/sponsor">Sponsor</a></p>

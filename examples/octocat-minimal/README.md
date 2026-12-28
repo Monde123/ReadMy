@@ -1,4 +1,4 @@
-<!-- readmy:template=minimal;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,projects@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=minimal;version=2.0.0;components=banner@2.0.0,identity@2.0.0,projects@2.0.0,prose@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -12,13 +12,22 @@
 <!-- section:location omitted : missing field -->
 <hr/>
 
+<h2>Projects</h2>
+<table width="100%">
+<tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/octocat/Hello-World">Hello-World</a></h3>
+      <p>My first repository</p>
+      <p><sub> · <code>C</code> · 42 stars</sub></p>
+    </td>
+    <td width="50%" valign="top"></td>
+  </tr>
+</tbody>
+</table>
+
 <h2>Overview</h2>
 <p>I love tacos</p>
-
-<h2>Projects</h2>
-<ul>
-<li><a href="https://github.com/octocat/Hello-World">Hello-World</a> — My first repository · C · 42 stars</li>
-</ul>
 
 <h2>Links</h2>
 <p><a href="https://github.com/octocat">GitHub</a> · <a href="https://github.blog">Website</a></p>

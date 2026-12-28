@@ -4,15 +4,15 @@ title: Security
 summary: "Defensive security principles and hardening projects without exploit disclosures."
 audiences:
   - professional
-theme: ink
-banner: sheet
+theme: paper
+banner: rule
 projects: list
 components:
   - banner
   - identity
+  - projects
   - prose
   - principles
-  - projects
   - links
   - colophon
 requires:

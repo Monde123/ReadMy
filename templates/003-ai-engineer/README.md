@@ -1,4 +1,4 @@
-<!-- readmy:template=003-ai-engineer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=003-ai-engineer;version=2.0.0;components=banner@2.0.0,identity@2.0.0,prose@2.0.0,projects@2.0.0,stack@2.0.0,tech-badges@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -20,12 +20,23 @@
 <p>Specialized in distributed training, quantized tensor runtimes (vLLM / TensorRT-LLM), and ultra-low-latency retrieval pipelines.</p>
 <p>Paged attention optimization, speculative decoding, and native CUDA kernel compilation on H100 SXM5 clusters.</p>
 
-<h2>Technologies</h2>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
-  <img alt="Tech Stack: vLLM, TensorRT-LLM, Triton, PyTorch, 8x H100 SXM5, Qdrant HNSW, CUDA 12, DeepSpeed" src="./assets/tech-badges-light.svg" />
-</picture>
+<h2>Projects</h2>
+<table width="100%">
+<tbody>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/example-user/aura-reason">Aura-Reason-7B</a></h3>
+      <p>Open-weights reasoning model optimized using Direct Preference Optimization (DPO).</p>
+      <p><sub> · <code>Python</code> · 1800 stars</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/example-user/turborag">TurboRAG-Engine</a></h3>
+      <p>Asynchronous distributed retrieval pipeline processing 4,000 QPS at p99 &lt; 50ms.</p>
+      <p><sub> · <code>Rust</code> · 3200 stars</sub></p>
+    </td>
+  </tr>
+</tbody>
+</table>
 
 <h2>Stack Topology</h2>
 <table width="100%">
@@ -38,23 +49,12 @@
 </tbody>
 </table>
 
-<h2>Projects</h2>
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/aura-reason">Aura-Reason-7B</a></h3>
-      <p>Open-weights reasoning model optimized using Direct Preference Optimization (DPO).</p>
-      <p><sub> · <code>Python</code> · ★ 1800</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/turborag">TurboRAG-Engine</a></h3>
-      <p>Asynchronous distributed retrieval pipeline processing 4,000 QPS at p99 &lt; 50ms.</p>
-      <p><sub> · <code>Rust</code> · ★ 3200</sub></p>
-    </td>
-  </tr>
-</tbody>
-</table>
+<h2>Technologies</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-badges-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-badges-light.svg" />
+  <img alt="Tech Stack: vLLM, TensorRT-LLM, Triton, PyTorch, 8x H100 SXM5, Qdrant HNSW, CUDA 12, DeepSpeed" src="./assets/tech-badges-light.svg" />
+</picture>
 
 <h2>Principles</h2>
 <ul>

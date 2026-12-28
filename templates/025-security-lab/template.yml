@@ -6,15 +6,15 @@ audiences:
   - security
   - sysadmin
 theme: signal
-banner: terminal
-projects: table
+banner: masthead
+projects: list
 components:
   - banner
   - identity
-  - prose
   - tech-badges
-  - checklist
+  - prose
   - projects
+  - checklist
   - principles
   - links
   - colophon

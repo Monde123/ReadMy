@@ -5,16 +5,17 @@ summary: "Real-time telemetry and mission-control station for SREs and distribut
 audiences:
   - professional
   - devops
-theme: signal
+theme: paper
 banner: cyber-hud
 projects: cards
+projects_variant: table
 components:
   - banner
   - identity
   - metrics
-  - prose
-  - tech-badges
   - stack
+  - tech-badges
+  - prose
   - projects
   - principles
   - links

@@ -5,9 +5,9 @@ summary: "High-throughput stream processing, real-time ingestion pipelines, and 
 audiences:
   - data
   - professional
-theme: ink
-banner: cyber-hud
-projects: cards
+theme: violet
+banner: terminal
+projects: list
 components:
   - banner
   - identity

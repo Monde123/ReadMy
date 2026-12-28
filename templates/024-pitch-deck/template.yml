@@ -5,15 +5,15 @@ summary: "Strategic showcase for startup founders, early customers, and investor
 audiences:
   - founder
   - business
-theme: paper
-banner: masthead
-projects: cards
+theme: ink
+banner: blueprint
+projects: list
 components:
   - banner
   - identity
   - metrics
-  - pitch
   - projects
+  - pitch
   - principles
   - links
   - colophon

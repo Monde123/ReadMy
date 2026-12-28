@@ -6,17 +6,17 @@ audiences:
   - frontend
   - creator
   - professional
-theme: violet
+theme: ink
 banner: rule
 projects: cards
 components:
   - banner
   - identity
-  - metrics
   - prose
+  - projects
   - tech-badges
   - stack
-  - projects
+  - metrics
   - principles
   - links
   - colophon

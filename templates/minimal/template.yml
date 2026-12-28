@@ -6,13 +6,13 @@ audiences:
   - beginner
   - professional
 theme: paper
-banner: rule
-projects: list
+banner: sheet
+projects: cards
 components:
   - banner
   - identity
-  - prose
   - projects
+  - prose
   - links
   - colophon
 requires:

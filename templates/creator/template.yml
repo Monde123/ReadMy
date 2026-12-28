@@ -5,15 +5,15 @@ summary: "Concise showcase for UI design systems, prototypes, and creative tooli
 audiences:
   - creator
 theme: violet
-banner: masthead
-projects: cards
+banner: rule
+projects: table
 components:
   - banner
   - identity
+  - stack
+  - tech-badges
   - prose
   - projects
-  - tech-badges
-  - stack
   - links
   - colophon
 requires:

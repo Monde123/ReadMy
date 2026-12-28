@@ -9,6 +9,8 @@ import { parseYaml } from "../lib/yaml.js";
 import { fetchGitHubProfile } from "../lib/github.js";
 import { fetchCurrentReadme, auditReadme, formatAuditReport } from "../lib/audit-profile.js";
 import { validateRepo } from "../tools/validate.js";
+import { analyzeVisualUniqueness } from "../lib/visual-audit.js";
+import { formatVisualAudit } from "../tools/visual-audit.js";
 import { ReadMyError } from "../lib/errors.js";
 
 function flag(args, name) {
@@ -119,6 +121,7 @@ Commands:
   render --template <id> --out <dir> [--profile <yml>]        Generate from a local profile
   adapt --template <id> --out <dir> [--github <user>|--profile <json>] Adapt a GitHub profile
   validate                                                    Validate catalog compliance
+  visual-audit                                                Report pairwise visual similarity across templates
 `);
     return;
   }
@@ -149,6 +152,13 @@ Commands:
       process.exit(1);
     }
     process.stdout.write("validation: ok\n");
+    return;
+  }
+
+  if (command === "visual-audit") {
+    const audit = analyzeVisualUniqueness(root);
+    process.stdout.write(formatVisualAudit(audit));
+    if (audit.conflicts.length > 0) process.exitCode = 1;
     return;
   }
 

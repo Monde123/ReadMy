@@ -1,4 +1,4 @@
-<!-- readmy:template=014-neon-command-center;version=2.0.0;components=banner@2.0.0,identity@2.0.0,metrics@2.0.0,prose@2.0.0,tech-badges@2.0.0,stack@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
+<!-- readmy:template=014-neon-command-center;version=2.0.0;components=banner@2.0.0,identity@2.0.0,metrics@2.0.0,stack@2.0.0,tech-badges@2.0.0,prose@2.0.0,projects@2.0.0,principles@2.0.0,links@2.0.0,colophon@2.0.0 -->
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg" />
@@ -42,9 +42,11 @@
 [████████████████████████████████████████████████] 100% HEALTHY
 POLICIES: ZERO-TOIL · AUTO-DRAIN · SEV-1 AUTO-TRIAGE · CHAOS-ENGINEERED</code></pre>
 
-<h2>Overview</h2>
-<p>I build self-healing distributed platforms, eliminate operational toil, and maintain state consensus under adversarial network partitions.</p>
-<p>Kernel-level packet filtering via eBPF XDP and vectorized Raft consensus engines.</p>
+<h2>Stack</h2>
+<ul>
+<li><strong>Compute &amp; Runtime</strong> — Kubernetes, Cilium eBPF, Linux Kernel, WASM</li>
+<li><strong>Distributed Data</strong> — Apache Kafka, ClickHouse, ScyllaDB, Redis</li>
+</ul>
 
 <h2>Technologies</h2>
 <picture>
@@ -53,27 +55,16 @@ POLICIES: ZERO-TOIL · AUTO-DRAIN · SEV-1 AUTO-TRIAGE · CHAOS-ENGINEERED</code
   <img alt="Tech Stack: Kubernetes, Cilium eBPF, Linux Kernel, WASM, Apache Kafka, ClickHouse, ScyllaDB, Redis" src="./assets/tech-badges-light.svg" />
 </picture>
 
-<h2>Stack</h2>
-<ul>
-<li><strong>Compute &amp; Runtime</strong> — Kubernetes, Cilium eBPF, Linux Kernel, WASM</li>
-<li><strong>Distributed Data</strong> — Apache Kafka, ClickHouse, ScyllaDB, Redis</li>
-</ul>
+<h2>Overview</h2>
+<p>I build self-healing distributed platforms, eliminate operational toil, and maintain state consensus under adversarial network partitions.</p>
+<p>Kernel-level packet filtering via eBPF XDP and vectorized Raft consensus engines.</p>
 
-<h2>Distributed Engines in Production</h2>
-<table width="100%">
+<h2>Projects</h2>
+<table>
+<thead><tr><th>Project</th><th>Description</th><th>Language</th><th>Stars</th></tr></thead>
 <tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🛡️ <a href="https://github.com/example-user/sentinel">Operation-Sentinel</a></h3>
-      <p>Kernel-level packet inspection daemon dropping 10M pps prior to socket allocation.</p>
-      <p><sub><code>10M pps filtered</code> · <code>Rust</code> · ★ 2400</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>⚡ <a href="https://github.com/example-user/chronoflux">Operation-ChronoFlux</a></h3>
-      <p>Distributed WAL replication engine built on Raft consensus with zero split-brain incidents.</p>
-      <p><sub><code>4.5k QPS commit rate</code> · <code>Go</code> · ★ 1950</sub></p>
-    </td>
-  </tr>
+<tr><td><a href="https://github.com/example-user/sentinel">Operation-Sentinel</a></td><td>Kernel-level packet inspection daemon dropping 10M pps prior to socket allocation.</td><td>Rust</td><td>2400</td></tr>
+<tr><td><a href="https://github.com/example-user/chronoflux">Operation-ChronoFlux</a></td><td>Distributed WAL replication engine built on Raft consensus with zero split-brain incidents.</td><td>Go</td><td>1950</td></tr>
 </tbody>
 </table>
 

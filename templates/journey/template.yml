@@ -5,8 +5,8 @@ summary: "Chronological narrative of engineering experience and key milestones."
 audiences:
   - professional
   - student
-theme: paper
-banner: rule
+theme: signal
+banner: cyber-hud
 projects: list
 components:
   - banner

@@ -5,17 +5,17 @@ summary: "High-density mobile profile featuring store ratings, crash-free metric
 audiences:
   - mobile
   - professional
-theme: ink
-banner: masthead
-projects: cards
+theme: violet
+banner: sheet
+projects: table
 components:
   - banner
   - identity
-  - metrics
+  - projects
   - prose
   - tech-badges
   - stack
-  - projects
+  - metrics
   - principles
   - links
   - colophon

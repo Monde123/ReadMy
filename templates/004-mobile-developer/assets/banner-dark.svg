@@ -1,11 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
   <title>Taylor Morgan — Staff Mobile Engineer (iOS &amp; Android)</title>
-  <rect width="880" height="140" fill="#010409"/>
-  <rect x="36" y="24" width="76" height="20" rx="3" fill="none" stroke="#f0f6fc" stroke-width="1.5"/>
-  <text x="74" y="38" text-anchor="middle" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="bold" letter-spacing="2">PROFILE</text>
-  <text x="36" y="74" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, sans-serif" font-size="36" font-weight="bold">Taylor Morgan</text>
-  <text x="36" y="108" fill="#8b949e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">Staff Mobile Engineer (iOS &amp; Android)</text>
-  <circle cx="836" cy="70" r="16" fill="none" stroke="#30363d" stroke-width="2"/>
-  <circle cx="836" cy="70" r="8" fill="#f0f6fc" opacity="0.5"/>
+  <rect width="880" height="140" fill="#1c1424"/>
+  <path d="M 24 34 L 24 24 L 34 24" fill="none" stroke="#d8b4fe" stroke-width="2"/>
+  <path d="M 856 34 L 856 24 L 846 24" fill="none" stroke="#d8b4fe" stroke-width="2"/>
+  <path d="M 24 106 L 24 116 L 34 116" fill="none" stroke="#d8b4fe" stroke-width="2"/>
+  <path d="M 856 106 L 856 116 L 846 116" fill="none" stroke="#d8b4fe" stroke-width="2"/>
+  <text x="36" y="44" fill="#d8b4fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1">NAME</text>
+  <text x="120" y="44" fill="#f3e8ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="20" font-weight="bold">Taylor Morgan</text>
+  <text x="36" y="76" fill="#d8b4fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="12" letter-spacing="1">ROLE</text>
+  <text x="120" y="76" fill="#f3e8ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="17">Staff Mobile Engineer (iOS &amp; Android)</text>
+  <line x1="36" y1="96" x2="844" y2="96" stroke="#4c1d95" stroke-width="1.5" stroke-dasharray="4 4"/>
+  <text x="36" y="122" fill="#d8b4fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" letter-spacing="1">ENGINEERING SHEET · LOCAL ASSET</text>
 </svg>
