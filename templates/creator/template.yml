@@ -4,9 +4,10 @@ title: Creator
 summary: "Concise showcase for UI design systems, prototypes, and creative tooling."
 audiences:
   - creator
-theme: violet
-banner: rule
+theme: paper
+banner: studio
 projects: table
+layout: character-sheet
 components:
   - banner
   - identity

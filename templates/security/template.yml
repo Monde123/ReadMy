@@ -4,9 +4,10 @@ title: Security
 summary: "Defensive security principles and hardening projects without exploit disclosures."
 audiences:
   - professional
-theme: paper
-banner: rule
-projects: list
+theme: rose
+banner: vault
+projects: table
+layout: sidebar-left
 components:
   - banner
   - identity

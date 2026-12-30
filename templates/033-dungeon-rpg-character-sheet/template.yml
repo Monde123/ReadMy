@@ -5,9 +5,10 @@ summary: "Fantasy tabletop adventure character sheet featuring class stats, spel
 audiences:
   - gamer
   - dev
-theme: paper
-banner: masthead
+theme: amber
+banner: quest
 projects: table
+layout: character-sheet
 components:
   - banner
   - identity

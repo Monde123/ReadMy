@@ -6,8 +6,9 @@ audiences:
   - creator
   - professional
 theme: ink
-banner: sheet
+banner: terminal
 projects: list
+layout: zen-single
 components:
   - banner
   - identity

@@ -13,18 +13,9 @@
 <hr/>
 
 <h2>Projects</h2>
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/octocat/Hello-World">Hello-World</a></h3>
-      <p>My first repository</p>
-      <p><sub> · <code>C</code> · 42 stars</sub></p>
-    </td>
-    <td width="50%" valign="top"></td>
-  </tr>
-</tbody>
-</table>
+<ul>
+<li><a href="https://github.com/octocat/Hello-World">Hello-World</a> — My first repository · C · 42 stars</li>
+</ul>
 
 <h2>Overview</h2>
 <p>I love tacos</p>

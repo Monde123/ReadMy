@@ -1,23 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img">
   <title>Roman Kowalski — Staff Data Streaming &amp; OLAP Platform Engineer</title>
-  <defs>
-    <style>
-      @keyframes blink { 0%, 49% { opacity: 0.9; } 50%, 100% { opacity: 0; } }
-      .cursor-blink { animation: blink 1s infinite; }
-    </style>
-    <filter id="shadow" x="-2%" y="-2%" width="104%" height="108%">
-      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#000000" flood-opacity="0.15"/>
-    </filter>
-  </defs>
-  <rect width="880" height="140" fill="#1c1424"/>
-  <rect x="16" y="16" width="848" height="108" rx="8" fill="#1c1424" stroke="#4c1d95" stroke-width="1.5" filter="url(#shadow)"/>
-  <line x1="16" y1="46" x2="864" y2="46" stroke="#4c1d95" stroke-width="1"/>
-  <circle cx="36" cy="31" r="5" fill="#ff5f56"/>
-  <circle cx="52" cy="31" r="5" fill="#ffbd2e"/>
-  <circle cx="68" cy="31" r="5" fill="#27c93f"/>
-  <text x="440" y="35" text-anchor="middle" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">bash — 80x24</text>
-  <text x="36" y="74" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="bold">$ whoami</text>
-  <text x="36" y="100" fill="#f3e8ff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Roman Kowalski — Staff Data Streaming &amp;amp; OLAP Platform Engineer</text>
-  <rect class="cursor-blink" x="836" y="90" width="8" height="12" fill="#d8b4fe" opacity="0.8"/>
+  <rect x="10" y="12" width="530" height="152" rx="12" fill="#06191a" stroke="#134e4a" stroke-width="1.5"/>
+  <circle cx="38" cy="36" r="4.5" fill="#2dd4bf"/>
+  <text x="52" y="40" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.5">LIVE STREAM TELEMETRY // OLAP</text>
+  <text x="34" y="90" fill="#f0fdfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Roman Kowalski</text>
+  <text x="34" y="122" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Staff Data Streaming &amp; OLAP Platform Engineer</text>
+  <rect x="554" y="12" width="316" height="96" rx="12" fill="#06191a" stroke="#134e4a" stroke-width="1.5"/>
+  <text x="572" y="34" fill="#5eead4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" letter-spacing="1">THROUGHPUT · EVENTS/SEC</text>
+  <rect x="576" y="72" width="18" height="24" rx="3" fill="#134e4a"/>
+  <rect x="604" y="58" width="18" height="38" rx="3" fill="#134e4a"/>
+  <rect x="632" y="46" width="18" height="50" rx="3" fill="#2dd4bf" opacity="0.65"/>
+  <rect x="660" y="64" width="18" height="32" rx="3" fill="#134e4a"/>
+  <rect x="688" y="40" width="18" height="56" rx="3" fill="#2dd4bf"/>
+  <rect x="716" y="52" width="18" height="44" rx="3" fill="#2dd4bf" opacity="0.75"/>
+  <rect x="744" y="36" width="18" height="60" rx="3" fill="#2dd4bf"/>
+  <rect x="772" y="48" width="18" height="48" rx="3" fill="#2dd4bf" opacity="0.8"/>
+  <rect x="800" y="32" width="18" height="64" rx="3" fill="#2dd4bf"/>
+  <rect x="828" y="44" width="18" height="52" rx="3" fill="#134e4a"/>
+  <rect x="554" y="120" width="152" height="44" rx="10" fill="#06191a" stroke="#2dd4bf" stroke-width="1.5"/>
+  <text x="630" y="146" text-anchor="middle" fill="#2dd4bf" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="bold">P99 &lt; 15ms</text>
+  <rect x="718" y="120" width="152" height="44" rx="10" fill="#06191a" stroke="#134e4a" stroke-width="1.5"/>
+  <text x="794" y="146" text-anchor="middle" fill="#f0fdfa" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" font-weight="bold">0% DATA LOSS</text>
 </svg>

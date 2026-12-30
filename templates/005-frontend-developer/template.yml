@@ -6,9 +6,10 @@ audiences:
   - frontend
   - creator
   - professional
-theme: ink
-banner: rule
+theme: rose
+banner: canvas
 projects: cards
+layout: bento-dashboard
 components:
   - banner
   - identity

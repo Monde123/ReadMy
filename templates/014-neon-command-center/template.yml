@@ -5,10 +5,10 @@ summary: "Real-time telemetry and mission-control station for SREs and distribut
 audiences:
   - professional
   - devops
-theme: paper
+theme: emerald
 banner: cyber-hud
-projects: cards
-projects_variant: table
+projects: table
+layout: bento-dashboard
 components:
   - banner
   - identity

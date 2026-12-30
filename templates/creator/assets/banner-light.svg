@@ -1,17 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="168" viewBox="0 0 880 168" role="img">
   <title>Hanaé Wolff — Interface Designer</title>
-  <defs>
-    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse">
-      <path d="M 20 0 L 0 0 0 20" fill="none" stroke="#e9d5ff" stroke-width="0.75" opacity="0.4"/>
-    </pattern>
-  </defs>
-  <rect width="880" height="140" fill="#faf5ff"/>
-  <rect width="880" height="140" fill="url(#grid)"/>
-  <rect x="36" y="24" width="8" height="8" fill="#6d28d9"/>
-  <text x="54" y="32" fill="#6d28d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11" letter-spacing="1.5">PROFILE // LOCAL SVG</text>
-  <text x="36" y="60" fill="#2e1065" font-family="ui-sans-serif, system-ui, sans-serif" font-size="32" font-weight="bold">Hanaé Wolff</text>
-  <text x="36" y="94" fill="#6d28d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">Interface Designer</text>
-  <line x1="36" y1="116" x2="844" y2="116" stroke="#6d28d9" stroke-width="3"/>
-  <line x1="36" y1="122" x2="200" y2="122" stroke="#e9d5ff" stroke-width="1.5"/>
+  <rect x="14" y="24" width="690" height="120" rx="60" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+  <rect x="48" y="42" width="112" height="20" rx="10" fill="#0550ae"/>
+  <text x="104" y="55" text-anchor="middle" fill="#ffffff" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="bold" letter-spacing="1.6">CREATOR</text>
+  <text x="48" y="92" fill="#1f2328" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="bold">Hanaé Wolff</text>
+  <text x="48" y="116" fill="#59636e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Interface Designer</text>
+  <path d="M 732,48 A 52,52 0 0 1 732,120" fill="none" stroke="#0550ae" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 756,30 A 74,74 0 0 1 756,138" fill="none" stroke="#0550ae" stroke-width="2.5" opacity="0.65" stroke-linecap="round"/>
+  <path d="M 780,14 A 94,94 0 0 1 780,154" fill="none" stroke="#d1d9e0" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="842" cy="84" r="18" fill="#0550ae"/>
+  <polygon points="837,75 852,84 837,93" fill="#ffffff"/>
 </svg>

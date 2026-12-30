@@ -1,19 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="188" viewBox="0 0 880 188" role="img">
   <title>Mathieu Valadier — Lead Financial Systems Architect</title>
-  <defs>
-    <pattern id="bp-grid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#e9d5ff" stroke-width="0.75" opacity="0.5"/>
-      <path d="M 12 0 L 12 24 M 0 12 L 24 12" fill="none" stroke="#e9d5ff" stroke-width="0.25" opacity="0.25"/>
-    </pattern>
-  </defs>
-  <rect width="880" height="140" fill="#faf5ff"/>
-  <rect width="880" height="140" fill="url(#bp-grid)"/>
-  <rect x="20" y="16" width="840" height="108" fill="none" stroke="#6d28d9" stroke-width="1.5"/>
-  <text x="36" y="34" fill="#6d28d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" letter-spacing="1.5">SYS ARCHITECTURE BLUEPRINT · REV 2.0</text>
-  <text x="840" y="34" text-anchor="end" fill="#6d28d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">SCALE: 1:1</text>
-  <text x="36" y="64" fill="#2e1065" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="bold">Mathieu Valadier</text>
-  <text x="36" y="96" fill="#6d28d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">SPEC: Lead Financial Systems Architect</text>
-  <rect x="680" y="86" width="170" height="32" fill="#faf5ff" stroke="#e9d5ff" stroke-width="1"/>
-  <text x="690" y="106" fill="#6d28d9" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10">APPROVED // READMY</text>
+  <line x1="28" y1="22" x2="540" y2="22" stroke="#4338ca" stroke-width="3"/>
+  <text x="28" y="44" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="bold" letter-spacing="1.8">IMMUTABLE LEDGER · 99.999% SLA</text>
+  <text x="28" y="84" fill="#1e1b4b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="bold">Mathieu Valadier</text>
+  <text x="28" y="114" fill="#3730a3" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15">Lead Financial Systems Architect</text>
+  <line x1="28" y1="146" x2="540" y2="146" stroke="#c7d2fe" stroke-width="1.5"/>
+  <polygon points="620,104 696,74 772,104 696,134" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.8"/>
+  <polygon points="620,104 696,134 696,164 620,134" fill="#c7d2fe" opacity="0.5"/>
+  <polygon points="772,104 696,134 696,164 772,134" fill="#4338ca" opacity="0.22"/>
+  <polygon points="708,54 784,24 860,54 784,84" fill="#eef2ff" stroke="#4338ca" stroke-width="2"/>
+  <polygon points="708,54 784,84 784,114 708,84" fill="#4338ca" opacity="0.35"/>
+  <polygon points="860,54 784,84 784,114 860,84" fill="#4338ca" opacity="0.75"/>
+  <text x="784" y="58" text-anchor="middle" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="bold">PCI-DSS</text>
 </svg>

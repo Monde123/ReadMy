@@ -92,3 +92,34 @@ test("template variants: modular variant overrides apply correctly and produce e
   assert.ok(result.markdown.includes("Grimoire of Spells &amp; Legendary Relics"));
   assert.ok(result.markdown.includes("⚔️ <a href=\"https://example.com/spell\">Spellbook</a>"));
 });
+
+test("post-header page layouts compose distinct multi-region GitHub-safe structures", () => {
+  const profile = sampleProfile({
+    summary: "Distributed systems architect.",
+    stack: [{ name: "Core", items: ["Rust", "Go"] }],
+    principles: ["Measure before optimizing."],
+    links: [{ label: "GitHub", url: "https://github.com/example" }],
+  });
+  const baseComponents = ["banner", "identity", "prose", "projects", "stack", "principles", "links", "colophon"];
+
+  const sidebarLeft = render(sampleTemplate({ layout: "sidebar-left", components: baseComponents }), profile);
+  assert.ok(sidebarLeft.markdown.includes('width="34%" valign="top"'));
+  assert.ok(sidebarLeft.markdown.includes('width="66%" valign="top"'));
+
+  const sidebarRight = render(sampleTemplate({ layout: "sidebar-right", components: baseComponents }), profile);
+  assert.ok(sidebarRight.markdown.includes('width="65%" valign="top"'));
+
+  const bento = render(sampleTemplate({ layout: "bento-dashboard", components: baseComponents }), profile);
+  assert.ok(bento.markdown.includes('width="55%" valign="top"'));
+  assert.ok(bento.markdown.includes("<details>"));
+
+  const editorial = render(sampleTemplate({ layout: "editorial-spread", components: baseComponents }), profile);
+  assert.ok(editorial.markdown.includes('<hr width="35%" />'));
+  assert.ok(editorial.markdown.includes('width="50%" valign="top"'));
+
+  const accordion = render(sampleTemplate({ layout: "accordion-dossier", components: baseComponents }), profile);
+  assert.ok(accordion.markdown.includes("<details open>"));
+
+  assert.equal(codeOf(() => render(sampleTemplate({ layout: "nonexistent-grid", components: baseComponents }), profile)), "UNKNOWN_LAYOUT");
+});
+

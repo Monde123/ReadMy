@@ -1,10 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="172" viewBox="0 0 880 172" role="img">
   <title>Julian Kross — Audio DSP Engineer &amp; Modular Synthesizer Designer</title>
-  <rect width="880" height="140" fill="#010409"/>
-  <rect x="16" y="16" width="848" height="108" rx="4" fill="#010409" stroke="#30363d" stroke-width="2"/>
-  <text x="36" y="36" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">╔═[ RETRO STATION 64K ]═══════════════════════════════════════════════╗</text>
-  <text x="36" y="64" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="26" font-weight="bold">Julian Kross</text>
-  <text x="36" y="96" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">&gt;&gt; Audio DSP Engineer &amp; Modular Synthesizer Designer</text>
-  <text x="36" y="118" fill="#8b949e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12">╚══════════════════════════════════════════════════════════════════════╝</text>
+  <path d="M 10,36 C 190,4 360,54 540,26 C 690,2 790,34 870,22 L 870,136 C 720,168 520,118 330,150 C 170,174 70,148 10,138 Z" fill="#1a1308" stroke="#78350f" stroke-width="1.5"/>
+  <text x="32" y="44" fill="#fcd34d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="1.6">ACOUSTIC DSP // 48KHZ · 24-BIT</text>
+  <text x="32" y="80" fill="#fef3c7" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Julian Kross</text>
+  <text x="32" y="106" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Audio DSP Engineer &amp; Modular Synthesizer Designer</text>
+  <path d="M 500,86 Q 530,36 560,86 T 620,86 T 680,86 T 740,86 T 800,86 T 856,86" fill="none" stroke="#fbbf24" stroke-width="2.5"/>
+  <path d="M 500,86 Q 520,58 540,86 T 580,86 T 620,86 T 660,86 T 700,86 T 740,86 T 780,86 T 820,86 T 856,86" fill="none" stroke="#fbbf24" stroke-width="1.2" opacity="0.45"/>
 </svg>

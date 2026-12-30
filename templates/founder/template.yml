@@ -5,9 +5,10 @@ summary: "Problem, offer, and proof without fabricated metrics."
 audiences:
   - creator
   - professional
-theme: violet
-banner: retro-ascii
+theme: teal
+banner: masthead
 projects: cards
+layout: editorial-spread
 components:
   - banner
   - identity

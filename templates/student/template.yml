@@ -5,9 +5,10 @@ summary: "Learning journey with early prototypes, coursework, and milestone road
 audiences:
   - student
   - beginner
-theme: paper
-banner: retro-ascii
+theme: crimson
+banner: notebook
 projects: list
+layout: timeline-spine
 components:
   - banner
   - identity

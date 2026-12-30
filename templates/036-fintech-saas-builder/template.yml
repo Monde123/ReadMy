@@ -5,9 +5,10 @@ summary: "Resilient core financial architecture, PCI-DSS compliant transactions,
 audiences:
   - professional
   - finance
-theme: violet
-banner: blueprint
+theme: indigo
+banner: ledger
 projects: cards
+layout: accordion-dossier
 components:
   - banner
   - identity

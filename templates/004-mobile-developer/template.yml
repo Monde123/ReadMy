@@ -6,8 +6,9 @@ audiences:
   - mobile
   - professional
 theme: violet
-banner: sheet
+banner: device
 projects: table
+layout: sidebar-left
 components:
   - banner
   - identity

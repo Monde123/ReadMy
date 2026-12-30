@@ -4,9 +4,10 @@ title: Engineer
 summary: "Clean technical specification for production engineering profiles."
 audiences:
   - professional
-theme: signal
+theme: ink
 banner: blueprint
 projects: table
+layout: sidebar-right
 components:
   - banner
   - identity

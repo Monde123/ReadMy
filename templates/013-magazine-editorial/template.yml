@@ -6,8 +6,9 @@ audiences:
   - author
   - designer
 theme: paper
-banner: terminal
+banner: editorial
 projects: table
+layout: editorial-spread
 components:
   - banner
   - identity

@@ -5,9 +5,10 @@ summary: "Vulnerability research, cloud infrastructure hardening, and responsibl
 audiences:
   - security
   - sysadmin
-theme: signal
-banner: masthead
+theme: crimson
+banner: shield
 projects: list
+layout: accordion-dossier
 components:
   - banner
   - identity

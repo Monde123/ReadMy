@@ -1,11 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="172" viewBox="0 0 880 172" role="img">
   <title>Camille Bernard — Open-Source Maintainer</title>
-  <rect width="880" height="140" fill="#f6f8fa"/>
-  <rect x="36" y="24" width="76" height="20" rx="3" fill="none" stroke="#24292f" stroke-width="1.5"/>
-  <text x="74" y="38" text-anchor="middle" fill="#24292f" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="bold" letter-spacing="2">PROFILE</text>
-  <text x="36" y="74" fill="#24292f" font-family="ui-sans-serif, system-ui, sans-serif" font-size="36" font-weight="bold">Camille Bernard</text>
-  <text x="36" y="108" fill="#57606a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">Open-Source Maintainer</text>
-  <circle cx="836" cy="70" r="16" fill="none" stroke="#d0d7de" stroke-width="2"/>
-  <circle cx="836" cy="70" r="8" fill="#24292f" opacity="0.5"/>
+  <path d="M 18,46 L 18,22 Q 18,12 28,12 L 246,12 Q 258,12 266,24 L 284,46 L 852,46 Q 862,46 862,56 L 862,150 Q 862,160 852,160 L 28,160 Q 18,160 18,150 Z" fill="#f8fafc" stroke="#0369a1" stroke-width="2"/>
+  <text x="44" y="34" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="bold" letter-spacing="1.6">MAINTAINER DOSSIER</text>
+  <text x="44" y="96" fill="#0f172a" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="bold">Camille Bernard</text>
+  <text x="44" y="130" fill="#334155" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15">Open-Source Maintainer</text>
+  <line x1="700" y1="68" x2="836" y2="68" stroke="#cbd5e1" stroke-width="1.5"/>
+  <text x="836" y="90" text-anchor="end" fill="#334155" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">LTS · SEMVER</text>
+  <text x="836" y="112" text-anchor="end" fill="#0369a1" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="bold">ZERO DEPS</text>
 </svg>

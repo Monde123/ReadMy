@@ -5,9 +5,10 @@ summary: "High-performance profile for machine learning systems, distributed tra
 audiences:
   - professional
   - researcher
-theme: signal
-banner: terminal
+theme: cobalt
+banner: neural
 projects: cards
+layout: sidebar-right
 components:
   - banner
   - identity

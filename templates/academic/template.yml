@@ -5,9 +5,10 @@ summary: "Research profile scoped to verified peer-reviewed publications."
 audiences:
   - student
   - professional
-theme: signal
-banner: retro-ascii
+theme: slate
+banner: diploma
 projects: table
+layout: sidebar-left
 components:
   - banner
   - identity

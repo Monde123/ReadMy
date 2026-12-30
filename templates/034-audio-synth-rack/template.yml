@@ -5,9 +5,10 @@ summary: "Digital signal processing, Eurorack modular hardware synthesis, and lo
 audiences:
   - creator
   - audio
-theme: ink
-banner: retro-ascii
+theme: amber
+banner: waveform
 projects: table
+layout: accordion-dossier
 components:
   - banner
   - identity

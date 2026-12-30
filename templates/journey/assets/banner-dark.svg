@@ -1,23 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="166" viewBox="0 0 880 166" role="img">
   <title>Awa Ndiaye — Systems Engineer</title>
-  <defs>
-    <style>
-      @keyframes reticle-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-      .reticle-pulse { animation: reticle-pulse 2s infinite ease-in-out; }
-    </style>
-    <pattern id="scanlines" width="10" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="2" x2="10" y2="2" stroke="#7c2d12" stroke-width="0.5" opacity="0.3"/>
-    </pattern>
-  </defs>
-  <rect width="880" height="140" fill="#1c1410"/>
-  <rect width="880" height="140" fill="url(#scanlines)"/>
-  <polygon points="16,34 34,16 846,16 864,34 864,122 846,140 16,140" fill="none" stroke="#fdba74" stroke-width="1.5"/>
-  <rect x="24" y="24" width="6" height="6" fill="#fdba74"/>
-  <text x="38" y="30" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">HUD // NODE-ALPHA // SECTOR-07</text>
-  <text x="840" y="30" text-anchor="end" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">DEFCON 5 · ONLINE</text>
-  <text x="36" y="64" fill="#ffedd5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Awa Ndiaye</text>
-  <text x="36" y="98" fill="#fdba74" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">&gt; Systems Engineer</text>
-  <line x1="36" y1="118" x2="844" y2="118" stroke="#7c2d12" stroke-width="1"/>
-  <circle class="reticle-pulse" cx="830" cy="118" r="4" fill="#fdba74"/>
+  <text x="28" y="26" fill="#d8b4fe" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="bold" letter-spacing="2">TRAJECTORY // MILESTONES</text>
+  <text x="28" y="58" fill="#f3e8ff" font-family="ui-sans-serif, system-ui, sans-serif" font-size="30" font-weight="bold">Awa Ndiaye</text>
+  <text x="28" y="84" fill="#d8b4fe" font-family="ui-sans-serif, system-ui, sans-serif" font-size="15">Systems Engineer</text>
+  <path d="M 28,142 C 210,142 320,96 500,118 C 660,136 740,94 852,96" fill="none" stroke="#4c1d95" stroke-width="3" stroke-linecap="round"/>
+  <path d="M 28,142 C 210,142 320,96 500,118 C 580,127 625,116 668,108" fill="none" stroke="#d8b4fe" stroke-width="3.5" stroke-linecap="round"/>
+  <circle cx="28" cy="142" r="7" fill="#d8b4fe"/>
+  <circle cx="256" cy="116" r="7" fill="#d8b4fe"/>
+  <circle cx="476" cy="116" r="7" fill="#d8b4fe"/>
+  <circle cx="668" cy="108" r="10" fill="#1c1424" stroke="#d8b4fe" stroke-width="3"/>
+  <circle cx="852" cy="96" r="6" fill="#1c1424" stroke="#4c1d95" stroke-width="2.5"/>
 </svg>

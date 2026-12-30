@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="176" viewBox="0 0 880 176" role="img">
   <title>Kaizen Vex — Platform SRE &amp; Distributed Systems Operator</title>
   <defs>
     <style>
@@ -7,17 +7,20 @@
       .reticle-pulse { animation: reticle-pulse 2s infinite ease-in-out; }
     </style>
     <pattern id="scanlines" width="10" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="2" x2="10" y2="2" stroke="#d1d9e0" stroke-width="0.5" opacity="0.3"/>
+      <line x1="0" y1="2" x2="10" y2="2" stroke="#bbf7d0" stroke-width="0.5" opacity="0.35"/>
     </pattern>
   </defs>
-  <rect width="880" height="140" fill="#ffffff"/>
-  <rect width="880" height="140" fill="url(#scanlines)"/>
-  <polygon points="16,34 34,16 846,16 864,34 864,122 846,140 16,140" fill="none" stroke="#0550ae" stroke-width="1.5"/>
-  <rect x="24" y="24" width="6" height="6" fill="#0550ae"/>
-  <text x="38" y="30" fill="#59636e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">HUD // NODE-ALPHA // SECTOR-07</text>
-  <text x="840" y="30" text-anchor="end" fill="#0550ae" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">DEFCON 5 · ONLINE</text>
-  <text x="36" y="64" fill="#1f2328" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Kaizen Vex</text>
-  <text x="36" y="98" fill="#0550ae" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">&gt; Platform SRE &amp; Distributed Systems Operator</text>
-  <line x1="36" y1="118" x2="844" y2="118" stroke="#d1d9e0" stroke-width="1"/>
-  <circle class="reticle-pulse" cx="830" cy="118" r="4" fill="#0550ae"/>
+  <polygon points="40,18 688,18 726,56 726,158 14,158 14,44" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <polygon points="40,18 688,18 726,56 726,158 14,158 14,44" fill="url(#scanlines)"/>
+  <polygon points="44,18 190,18 176,34 30,34" fill="#15803d"/>
+  <text x="54" y="30" fill="#f0fdf4" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="9" font-weight="bold" letter-spacing="1.6">SRE HUD · NODE-07</text>
+  <text x="676" y="34" text-anchor="end" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">DEFCON 5 · ONLINE</text>
+  <text x="48" y="88" fill="#052e16" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Kaizen Vex</text>
+  <text x="48" y="118" fill="#15803d" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">&gt; Platform SRE &amp; Distributed Systems Operator</text>
+  <line x1="48" y1="138" x2="690" y2="138" stroke="#bbf7d0" stroke-width="1"/>
+  <circle cx="796" cy="88" r="56" fill="#f0fdf4" stroke="#15803d" stroke-width="2"/>
+  <circle cx="796" cy="88" r="36" fill="none" stroke="#bbf7d0" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <line x1="796" y1="24" x2="796" y2="152" stroke="#bbf7d0" stroke-width="1"/>
+  <line x1="732" y1="88" x2="860" y2="88" stroke="#bbf7d0" stroke-width="1"/>
+  <circle class="reticle-pulse" cx="796" cy="88" r="9" fill="#15803d"/>
 </svg>

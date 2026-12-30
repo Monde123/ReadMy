@@ -1,11 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="192" viewBox="0 0 880 192" role="img">
   <title>Sarah Chen — Principal Vulnerability Researcher &amp; Red Team Operator</title>
-  <rect width="880" height="140" fill="#1c1410"/>
-  <rect x="36" y="24" width="76" height="20" rx="3" fill="none" stroke="#fdba74" stroke-width="1.5"/>
-  <text x="74" y="38" text-anchor="middle" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="bold" letter-spacing="2">PROFILE</text>
-  <text x="36" y="74" fill="#ffedd5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="36" font-weight="bold">Sarah Chen</text>
-  <text x="36" y="108" fill="#fdba74" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">Principal Vulnerability Researcher &amp; Red Team Operator</text>
-  <circle cx="836" cy="70" r="16" fill="none" stroke="#7c2d12" stroke-width="2"/>
-  <circle cx="836" cy="70" r="8" fill="#fdba74" opacity="0.5"/>
+  <polygon points="14,44 748,44 748,148 14,148 14,44" fill="#1a0a0d" stroke="#7f1d1d" stroke-width="1.5"/>
+  <rect x="14" y="44" width="734" height="6" fill="#f87171"/>
+  <text x="36" y="70" fill="#f87171" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" font-weight="bold" letter-spacing="1.8">OFFENSIVE &amp; DEFENSIVE LAB · RFC 9116</text>
+  <text x="36" y="100" fill="#fef2f2" font-family="ui-sans-serif, system-ui, sans-serif" font-size="28" font-weight="bold">Sarah Chen</text>
+  <text x="36" y="124" fill="#fca5a5" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14">Principal Vulnerability Researcher &amp; Red Team Operator</text>
+  <path d="M 786,14 L 856,38 L 856,98 C 856,140 826,164 786,180 C 746,164 716,140 716,98 L 716,38 Z" fill="#1a0a0d" stroke="#f87171" stroke-width="3"/>
+  <path d="M 786,28 L 842,48 L 842,96 C 842,130 818,150 786,164 C 754,150 730,130 730,96 L 730,48 Z" fill="none" stroke="#7f1d1d" stroke-width="1.2"/>
+  <path d="M 762,96 L 778,112 L 814,72" fill="none" stroke="#f87171" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>

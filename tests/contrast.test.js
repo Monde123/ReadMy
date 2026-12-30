@@ -39,13 +39,19 @@ test("every design text token achieves at least 4.5:1 contrast against its backg
     },
   };
   assert.deepEqual(tokens.space, { xs: 4, sm: 8, md: 16, lg: 24 });
+  assert.ok(Object.keys(tokens.themes).length >= 10, "expected at least 10 WCAG themes");
   for (const [themeName, theme] of Object.entries(spec)) {
     for (const mode of ["light", "dark"]) {
       for (const role of ["bg", "text", "muted", "accent"]) {
         assert.equal(tokens.themes[themeName][mode][role], theme[mode][role]);
       }
+    }
+  }
+  for (const [themeName, theme] of Object.entries(tokens.themes)) {
+    for (const mode of ["light", "dark"]) {
       for (const role of ["text", "muted", "accent"]) {
-        assert.ok(contrastRatio(theme[mode][role], theme[mode].bg) >= 4.5);
+        const ratio = contrastRatio(theme[mode][role], theme[mode].bg);
+        assert.ok(ratio >= 4.5, `${themeName}.${mode}.${role} contrast ${ratio.toFixed(2)} < 4.5`);
       }
     }
   }

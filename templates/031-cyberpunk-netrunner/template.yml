@@ -5,9 +5,10 @@ summary: "Immersive HUD dossier for offensive security researchers, firmware ana
 audiences:
   - hacker
   - security
-theme: ink
-banner: cyber-hud
+theme: indigo
+banner: retro-ascii
 projects: table
+layout: sidebar-left
 components:
   - banner
   - identity

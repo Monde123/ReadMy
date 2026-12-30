@@ -13,22 +13,10 @@
 <hr/>
 
 <h2>Projects</h2>
-<table width="100%">
-<tbody>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/bruine">Bruine</a></h3>
-      <p>Minimal HTTP service in Go with bounded timeouts.</p>
-      <p><sub> · <code>Go</code></sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/example-user/carnet">Carnet</a></h3>
-      <p>Version-controlled technical notes in Markdown.</p>
-      <p><sub> · <code>Markdown</code></sub></p>
-    </td>
-  </tr>
-</tbody>
-</table>
+<ul>
+<li><a href="https://github.com/example-user/bruine">Bruine</a> — Minimal HTTP service in Go with bounded timeouts. · Go</li>
+<li><a href="https://github.com/example-user/carnet">Carnet</a> — Version-controlled technical notes in Markdown. · Markdown</li>
+</ul>
 
 <h2>Overview</h2>
 <p>I build small, explicit, and observable services.</p>

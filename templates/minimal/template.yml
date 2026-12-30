@@ -5,9 +5,10 @@ summary: "Short typographic profile for immediate readability."
 audiences:
   - beginner
   - professional
-theme: paper
-banner: sheet
-projects: cards
+theme: cobalt
+banner: rule
+projects: list
+layout: zen-single
 components:
   - banner
   - identity

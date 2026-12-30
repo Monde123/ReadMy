@@ -1,23 +1,11 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="184" viewBox="0 0 880 184" role="img">
   <title>Vektor // 0xNULL — Offensive Security Specialist &amp; Cyberware Builder</title>
-  <defs>
-    <style>
-      @keyframes reticle-pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-      .reticle-pulse { animation: reticle-pulse 2s infinite ease-in-out; }
-    </style>
-    <pattern id="scanlines" width="10" height="4" patternUnits="userSpaceOnUse">
-      <line x1="0" y1="2" x2="10" y2="2" stroke="#d0d7de" stroke-width="0.5" opacity="0.3"/>
-    </pattern>
-  </defs>
-  <rect width="880" height="140" fill="#f6f8fa"/>
-  <rect width="880" height="140" fill="url(#scanlines)"/>
-  <polygon points="16,34 34,16 846,16 864,34 864,122 846,140 16,140" fill="none" stroke="#24292f" stroke-width="1.5"/>
-  <rect x="24" y="24" width="6" height="6" fill="#24292f"/>
-  <text x="38" y="30" fill="#57606a" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">HUD // NODE-ALPHA // SECTOR-07</text>
-  <text x="840" y="30" text-anchor="end" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10">DEFCON 5 · ONLINE</text>
-  <text x="36" y="64" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Vektor // 0xNULL</text>
-  <text x="36" y="98" fill="#24292f" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1">&gt; Offensive Security Specialist &amp; Cyberware Builder</text>
-  <line x1="36" y1="118" x2="844" y2="118" stroke="#d0d7de" stroke-width="1"/>
-  <circle class="reticle-pulse" cx="830" cy="118" r="4" fill="#24292f"/>
+  <rect x="34" y="28" width="834" height="142" fill="#4338ca" opacity="0.22"/>
+  <rect x="24" y="18" width="834" height="142" fill="#eef2ff" stroke="#c7d2fe" stroke-width="1.5"/>
+  <rect x="12" y="10" width="834" height="138" fill="#eef2ff" stroke="#4338ca" stroke-width="2"/>
+  <text x="42" y="38" fill="#3730a3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">╔═[ CYBERDECK 64K // NETRUNNER ]═══════════════════════════════════╗</text>
+  <text x="42" y="84" fill="#1e1b4b" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="28" font-weight="bold">Vektor // 0xNULL</text>
+  <text x="42" y="122" fill="#4338ca" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14">&gt;&gt; Offensive Security Specialist &amp; Cyberware Builder</text>
+  <text x="42" y="138" fill="#3730a3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11">╚═[ ICE: BREACHED ]══════════════════════════════════[ SYNC: 99.8% ]╝</text>
 </svg>

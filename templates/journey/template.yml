@@ -5,9 +5,10 @@ summary: "Chronological narrative of engineering experience and key milestones."
 audiences:
   - professional
   - student
-theme: signal
-banner: cyber-hud
+theme: violet
+banner: horizon
 projects: list
+layout: timeline-spine
 components:
   - banner
   - identity

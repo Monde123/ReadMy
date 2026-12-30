@@ -5,9 +5,10 @@ summary: "Repository table for developers actively maintaining open-source proje
 audiences:
   - professional
   - creator
-theme: ink
-banner: masthead
+theme: slate
+banner: sheet
 projects: cards
+layout: accordion-dossier
 components:
   - banner
   - identity

@@ -1,11 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="880" height="140" viewBox="0 0 880 140" role="img">
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="192" viewBox="0 0 880 192" role="img">
   <title>Eldrin Shadowstride — Level 42 Code-Mage &amp; Dungeon Architect</title>
-  <rect width="880" height="140" fill="#ffffff"/>
-  <rect x="36" y="24" width="76" height="20" rx="3" fill="none" stroke="#0550ae" stroke-width="1.5"/>
-  <text x="74" y="38" text-anchor="middle" fill="#0550ae" font-family="ui-sans-serif, system-ui, sans-serif" font-size="10" font-weight="bold" letter-spacing="2">PROFILE</text>
-  <text x="36" y="74" fill="#1f2328" font-family="ui-sans-serif, system-ui, sans-serif" font-size="36" font-weight="bold">Eldrin Shadowstride</text>
-  <text x="36" y="108" fill="#59636e" font-family="ui-sans-serif, system-ui, sans-serif" font-size="16">Level 42 Code-Mage &amp; Dungeon Architect</text>
-  <circle cx="836" cy="70" r="16" fill="none" stroke="#d1d9e0" stroke-width="2"/>
-  <circle cx="836" cy="70" r="8" fill="#0550ae" opacity="0.5"/>
+  <polygon points="104,44 854,44 872,62 872,130 854,148 104,148" fill="#fffbeb" stroke="#9a3412" stroke-width="2"/>
+  <line x1="196" y1="54" x2="848" y2="54" stroke="#fde68a" stroke-width="1"/>
+  <line x1="196" y1="138" x2="848" y2="138" stroke="#fde68a" stroke-width="1"/>
+  <text x="208" y="70" fill="#92400e" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10" letter-spacing="2">CHARACTER SHEET · GUILD CREST</text>
+  <text x="208" y="100" fill="#451a03" font-family="Georgia, 'Times New Roman', serif" font-size="28" font-weight="bold">Eldrin Shadowstride</text>
+  <text x="208" y="122" fill="#9a3412" font-family="Georgia, 'Times New Roman', serif" font-size="15">Level 42 Code-Mage &amp; Dungeon Architect</text>
+  <polygon points="102,12 164,34 176,104 102,180 28,104 40,34" fill="#fffbeb" stroke="#9a3412" stroke-width="3"/>
+  <polygon points="102,24 152,42 162,100 102,164 42,100 52,42" fill="none" stroke="#fde68a" stroke-width="1.2"/>
+  <polygon points="102,52 126,92 102,132 78,92" fill="#9a3412" opacity="0.22"/>
+  <text x="102" y="102" text-anchor="middle" fill="#9a3412" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="bold">E</text>
 </svg>

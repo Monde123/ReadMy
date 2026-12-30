@@ -5,9 +5,10 @@ summary: "Strategic showcase for startup founders, early customers, and investor
 audiences:
   - founder
   - business
-theme: ink
-banner: blueprint
+theme: signal
+banner: keynote
 projects: list
+layout: editorial-spread
 components:
   - banner
   - identity

@@ -5,9 +5,10 @@ summary: "High-throughput stream processing, real-time ingestion pipelines, and 
 audiences:
   - data
   - professional
-theme: violet
-banner: terminal
+theme: teal
+banner: telemetry
 projects: list
+layout: sidebar-right
 components:
   - banner
   - identity
