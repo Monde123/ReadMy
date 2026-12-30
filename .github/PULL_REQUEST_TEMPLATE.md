@@ -1,23 +1,32 @@
-## Intention
+## Intent
 
-<!-- Public visé, gabarit ou composant, une seule intention. -->
+<!-- Target audience, template, theme/banner, or bug fix — one clear intent per PR. -->
 
-## Vérification
+## Verification
 
 ```bash
 node --test tests/*.test.js
 node tools/validate.js
+node cli/readmy.js visual-audit
+node tools/build-web-catalog.js
 ```
 
-Coller le résumé (nombre de tests, échecs).
+Paste the test & visual-audit summary below:
 
-## Contrôles
+```text
+tests:
+validation:
+visual-audit max pair:
+```
 
-- [ ] Aucun service distant nouveau (Shields, Vercel, Heroku, skillicons, Demolab).
-- [ ] Aucun fait inventé pour remplir un trou.
-- [ ] Les fichiers générés viennent de `node tools/build.js`.
-- [ ] Pas de secret dans le diff.
+## Checklist
 
-## Licence
+- [ ] No remote image/widget hosts added (`shields.io`, `vercel.app`, `herokuapp.com`, `skillicons.dev`, `demolab.com`, `komarev.com`).
+- [ ] No fabricated facts, metrics, or real personal profiles copied into examples.
+- [ ] All generated files (`README.md`, `assets/*.svg`) were built deterministically via `node tools/build.js`.
+- [ ] Every text token passes WCAG >= 4.5:1 contrast and all template pairs stay strictly below **40%** similarity.
+- [ ] No secrets or API tokens in the diff.
 
-La licence MIT du dépôt ne change pas dans cette pull request.
+## License
+
+The repository MIT license remains unchanged by this pull request.

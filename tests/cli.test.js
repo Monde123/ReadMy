@@ -40,3 +40,19 @@ test("empty yaml profile rejected by render command", () => {
   assert.equal(result.status, 1);
   assert.ok(result.stderr.includes("YAML_EMPTY"));
 });
+
+test("scaffold creates a valid template package and rejects invalid ids", () => {
+  const bad = run(["scaffold", "Invalid_ID"]);
+  assert.equal(bad.status, 1);
+  assert.ok(bad.stderr.includes("INVALID_TEMPLATE_ID"));
+
+  const out = fs.mkdtempSync(path.join(os.tmpdir(), "readmy-scaffold-"));
+  const res = run(["scaffold", "devrel-starter", "--theme", "emerald", "--banner", "studio", "--projects", "cards", "--out", out]);
+  assert.equal(res.status, 0, res.stderr);
+  assert.equal(fs.existsSync(path.join(out, "template.yml")), true);
+  assert.equal(fs.existsSync(path.join(out, "profile.example.yml")), true);
+  assert.equal(fs.existsSync(path.join(out, "README.md")), true);
+  assert.equal(fs.existsSync(path.join(out, "assets", "banner-light.svg")), true);
+  assert.equal(fs.existsSync(path.join(out, "assets", "banner-dark.svg")), true);
+});
+

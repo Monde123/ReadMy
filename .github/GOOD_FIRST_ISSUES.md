@@ -1,61 +1,48 @@
-# Issues proposées
+# Good First Issues — Ready to Open on GitHub
 
-Ces issues ne sont pas créées sur GitHub. Moïse peut les ouvrir après lecture. L'étiquette suggérée est `good first issue`, définie dans [labels.yml](labels.yml) et non appliquée automatiquement.
+Curated starter issues designed to welcome first-time contributors with clear acceptance criteria and zero `npm install` friction. Apply the `good first issue` and `help wanted` labels defined in [labels.yml](labels.yml).
 
-## 1. Exemple d'overrides complet
+## 1. Add a `devrel` (Developer Relations) Template
 
-Fichier : `skills/readmy-profile-adapter/fixtures/`.
+- **Goal**: Add `templates/devrel/` showcasing talks, workshops, community guides, and OSS demos using `node cli/readmy.js scaffold devrel`.
+- **Acceptance**: Fictional `profile.example.yml`, passes `node tools/build.js`, `node --test tests/*.test.js`, `node tools/validate.js`, and stays `< 40%` in `node cli/readmy.js visual-audit`.
 
-Ajouter une fixture où `overrides.role` et `overrides.projects` sont remplis par la personne, puis un test qui vérifie la provenance `user` et l'avertissement si le nom de dépôt n'est pas dans `github.repos`.
+## 2. Add an `embedded-hardware` (Firmware & IoT) Template
 
-Critère : le test échoue si l'avertissement disparaît.
+- **Goal**: Add `templates/embedded-hardware/` with a custom local SVG banner (e.g., `pcb-trace` in `lib/svg.js`) for microcontroller, FPGA, and RTOS engineers.
+- **Acceptance**: Valid ElementTree SVG under 20 KB, WCAG `>= 4.5:1`, `< 40%` pairwise similarity.
 
-## 2. Poids total des SVG
+## 3. Add an `educator` (Teacher & Course Author) Template
 
-Fichier : `tests/catalog.test.js`.
+- **Goal**: Add `templates/educator/` focused on open courseware, syllabi, office hours, and student projects.
+- **Acceptance**: Reuses existing components (`banner`, `identity`, `prose`, `publications`, `checklist`, `links`, `colophon`), passes full CI.
 
-Ajouter une assertion : la somme des octets des vingt SVG de gabarit reste sous 40 000. La valeur actuelle se mesure avec `wc -c templates/*/assets/*.svg`.
+## 4. Add a Total SVG Footprint Guard Test
 
-Critère : le test échoue si un bandeau embarque une image encodée.
+- **File**: `tests/catalog.test.js`
+- **Goal**: Assert that every generated SVG stays well under 15 KB and that total catalog SVG weight does not regress unexpectedly (preventing accidental embedded raster data).
+- **Acceptance**: Test fails cleanly if an oversized SVG is introduced.
 
-## 3. Documenter le code `SECTION_NON_AFFICHEE`
+## 5. Add 360px Mobile Viewport Audit Report
 
-Fichier : `ARCHITECTURE.md`.
+- **File**: `docs/audits/QUALITE.md`
+- **Goal**: Inspect all 22 templates at 360px width (e.g., using `.design/projects/templates-audit/canvas.html` or `npm run web:serve`) and verify zero horizontal overflow on SVG banners and HTML tables.
+- **Acceptance**: Reproducible table of observed behavior across all 22 templates.
 
-Le code existe dans `lib/render.js`. Ajouter un exemple YAML minimal qui le déclenche, et un test déjà proche dans `tests/render.test.js` s'il manque cet exemple dans la doc.
+## 6. Add New One-Click Presets to Live Studio Workbench
 
-Critère : une personne qui colle un `pitch` dans `minimal` voit l'erreur sans lire le code.
+- **File**: `web/app.js`
+- **Goal**: Add 3 diverse developer persona presets (e.g., Mobile Engineer, Audio DSP Hacker, Open-Source Maintainer) to the Studio Workbench quick-load bar.
+- **Acceptance**: All presets render cleanly in both Light and Dark mode in `npm run web:serve`.
 
-## 4. Vérifier la largeur du gabarit terminal
+## 7. Expand `tech-badges` Vector Icons Set
 
-Fichier : `QUALITE.md`.
+- **File**: `lib/svg.js`
+- **Goal**: Add clean, minimal vector glyphs for 5 popular languages/tools currently falling back to text-only badges (e.g., Zig, Elixir, Swift, Kotlin, Nix) with unit tests in `tests/render.test.js`.
+- **Acceptance**: Valid XML, zero external URLs, passes `node --test tests/*.test.js`.
 
-Ouvrir `templates/terminal/README.md` dans un viewport de 360 px et noter si le bandeau déborde ou se met à l'échelle. Écrire le constat, pas une impression.
+## 8. Document `SECTION_NON_AFFICHEE` and YAML Subset Errors
 
-Critère : une phrase avec la largeur testée et le comportement observé.
-
-## 5. Gabarit enseignant, seulement s'il réutilise les composants
-
-Dossier : `templates/enseignant/`.
-
-Réutiliser `banner`, `identity`, `prose`, `checklist`, `links`, `colophon`. Pas de composant nouveau. Profil fictif, sans établissement réel.
-
-Critère : `node tools/validate.js` reste vert et le nombre de gabarits du test de catalogue est mis à jour exprès.
-
-## État
-
-Liste prête, issues non ouvertes.
-
-## Prochaines actions
-
-Moïse choisit lesquelles créer. Le fichier peut rester si aucune n'est retenue.
-
-## Risques
-
-L'issue 5 élargit le catalogue. Elle n'est un bon premier pas que si les composants suffisent. Sinon la laisser fermée.
-
-### Notion bonus
-
-- Tableau des cinq propositions avec colonne « créée oui/non ».
-- Lien vers `labels.yml` pour l'étiquette à poser à la main.
-- Ne pas importer cette liste en masse.
+- **File**: `docs/architecture/ARCHITECTURE.md`
+- **Goal**: Add minimal copy-pasteable YAML error examples so contributors understand exact error codes without reading `lib/yaml.js` or `lib/render.js`.
+- **Acceptance**: Links pass `node tools/validate.js`.

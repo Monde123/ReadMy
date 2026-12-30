@@ -22,6 +22,8 @@
     "cli": "node cli/readmy.js",
     "test": "node --test tests/*.test.js",
     "validate": "node tools/validate.js",
+    "visual-audit": "node tools/visual-audit.js",
+    "scaffold": "node cli/readmy.js scaffold",
     "build": "node tools/build.js",
     "web:catalog": "node tools/build-web-catalog.js",
     "web:serve": "node tools/serve.js",

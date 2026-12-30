@@ -1,30 +1,48 @@
-name: Gabarit
-description: Proposer un gabarit qui occupe un public encore absent du catalogue.
-title: "gabarit: "
+name: New Template Proposal
+description: Propose a new zero-dependency profile template for an underserved developer persona.
+title: "template: "
 labels:
   - gabarit
+  - enhancement
 body:
   - type: textarea
-    id: public
+    id: audience
     attributes:
-      label: Public
+      label: Target Audience / Persona
+      placeholder: e.g., DevRel Engineer, Hardware / Embedded Systems Engineer, Educator, Technical Writer...
     validations:
       required: true
   - type: textarea
-    id: trou
+    id: gap
     attributes:
-      label: Quel trou du catalogue ce gabarit couvre
-      description: Nommez les gabarits existants qui ne suffisent pas.
+      label: What gap in the 22-template catalog does this cover?
+      description: Explain how it differs visually and structurally from existing templates (< 40% similarity).
     validations:
       required: true
   - type: dropdown
     id: theme
     attributes:
-      label: Thème envisagé
+      label: Preferred WCAG Theme
       options:
         - paper
         - ink
         - signal
         - violet
+        - emerald
+        - cobalt
+        - crimson
+        - amber
+        - slate
+        - rose
+        - teal
+        - indigo
+        - New WCAG theme (specify in description)
     validations:
       required: true
+  - type: input
+    id: banner
+    attributes:
+      label: Banner Style (existing or new SVG proposal)
+      placeholder: e.g., Existing style or propose a new local SVG banner
+    validations:
+      required: false

@@ -1,0 +1,11 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Live Marketplace & Studio Workbench
+    url: https://monde123.github.io/ReadMy/
+    about: Browse all 22 templates and preview your GitHub profile live in the browser.
+  - name: Template Gallery (Markdown)
+    url: https://github.com/Monde123/ReadMy/blob/main/docs/GALERIE.md
+    about: Inspect all 22 zero-dependency templates and their local SVG banners.
+  - name: Contributing Guide (5-Minute Quickstart)
+    url: https://github.com/Monde123/ReadMy/blob/main/CONTRIBUTING.md
+    about: Scaffold, build, and validate your first template or WCAG theme.

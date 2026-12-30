@@ -12,7 +12,11 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - name: tests
+      - name: unit tests
         run: node --test tests/*.test.js
-      - name: validation
+      - name: repo & visual uniqueness validation (< 40%)
         run: node tools/validate.js
+      - name: visual uniqueness report
+        run: node cli/readmy.js visual-audit
+      - name: web showcase catalog isolation check
+        run: node tools/build-web-catalog.js

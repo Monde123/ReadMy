@@ -1,0 +1,24 @@
+name: New WCAG Theme or Local SVG Banner
+description: Contribute a new WCAG 2.1 AA theme palette or bespoke local SVG banner architecture.
+title: "design: "
+labels:
+  - enhancement
+  - good first issue
+body:
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Contribution Type
+      options:
+        - New WCAG Theme (design/tokens.json)
+        - New Local SVG Banner Style (lib/svg.js)
+        - Both (Theme + Banner)
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Visual Concept & Palette / Geometry
+      description: Share hex values (light & dark, >= 4.5:1 contrast) or describe the SVG banner structure (< 20 KB, zero external URLs).
+    validations:
+      required: true
