@@ -1740,3 +1740,56 @@ body {
   gap: var(--spacing-16);
   flex-wrap: wrap;
 }
+
+/* =============================================================================
+   11. SCULPTURAL BANNER & POST-HEADER STUDIO LAYOUTS
+   ============================================================================= */
+.viewport-banner-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.gh-layout-grid {
+  display: grid;
+  gap: 18px;
+  align-items: start;
+  margin: 12px 0;
+}
+
+.gh-layout-sidebar-left { grid-template-columns: 34% 1fr; }
+.gh-layout-sidebar-right { grid-template-columns: 1fr 35%; }
+.gh-layout-bento { grid-template-columns: 55% 1fr; }
+.gh-layout-spread { grid-template-columns: 1fr 1fr; }
+.gh-layout-timeline { grid-template-columns: 58% 1fr; }
+
+.gh-editorial-head {
+  text-align: center;
+  margin-bottom: 12px;
+}
+
+.gh-editorial-rule {
+  width: 35%;
+  margin: 10px auto;
+  border: 0;
+  border-top: 1px solid currentColor;
+  opacity: 0.25;
+}
+
+.gh-drawer {
+  border: 1px solid rgba(128, 128, 128, 0.28);
+  border-radius: 8px;
+  padding: 10px 14px;
+  margin: 10px 0;
+}
+
+.gh-drawer summary {
+  cursor: pointer;
+}
+
+@media (max-width: 720px) {
+  .gh-layout-grid {
+    grid-template-columns: 1fr;
+  }
+}
+

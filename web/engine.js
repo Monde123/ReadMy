@@ -28,6 +28,38 @@ export const TOKENS = {
       light: { bg: "#faf5ff", text: "#2e1065", muted: "#6d28d9", accent: "#6d28d9", line: "#e9d5ff" },
       dark: { bg: "#1c1424", text: "#f3e8ff", muted: "#d8b4fe", accent: "#d8b4fe", line: "#4c1d95" },
     },
+    emerald: {
+      light: { bg: "#f0fdf4", text: "#052e16", muted: "#166534", accent: "#15803d", line: "#bbf7d0" },
+      dark: { bg: "#071710", text: "#ecfdf5", muted: "#86efac", accent: "#4ade80", line: "#14532d" },
+    },
+    cobalt: {
+      light: { bg: "#eff6ff", text: "#172554", muted: "#1e40af", accent: "#1d4ed8", line: "#bfdbfe" },
+      dark: { bg: "#091326", text: "#eff6ff", muted: "#93c5fd", accent: "#60a5fa", line: "#1e3a8a" },
+    },
+    crimson: {
+      light: { bg: "#fef2f2", text: "#450a0a", muted: "#991b1b", accent: "#b91c1c", line: "#fecaca" },
+      dark: { bg: "#1a0a0d", text: "#fef2f2", muted: "#fca5a5", accent: "#f87171", line: "#7f1d1d" },
+    },
+    amber: {
+      light: { bg: "#fffbeb", text: "#451a03", muted: "#92400e", accent: "#9a3412", line: "#fde68a" },
+      dark: { bg: "#1a1308", text: "#fef3c7", muted: "#fcd34d", accent: "#fbbf24", line: "#78350f" },
+    },
+    slate: {
+      light: { bg: "#f8fafc", text: "#0f172a", muted: "#334155", accent: "#0369a1", line: "#cbd5e1" },
+      dark: { bg: "#0b1120", text: "#f1f5f9", muted: "#94a3b8", accent: "#38bdf8", line: "#334155" },
+    },
+    rose: {
+      light: { bg: "#fff1f2", text: "#4c0519", muted: "#9f1239", accent: "#be123c", line: "#fecdd3" },
+      dark: { bg: "#1c0a12", text: "#ffe4e6", muted: "#fda4af", accent: "#fb7185", line: "#881337" },
+    },
+    teal: {
+      light: { bg: "#f0fdfa", text: "#042f2e", muted: "#115e59", accent: "#0f766e", line: "#99f6e4" },
+      dark: { bg: "#06191a", text: "#f0fdfa", muted: "#5eead4", accent: "#2dd4bf", line: "#134e4a" },
+    },
+    indigo: {
+      light: { bg: "#eef2ff", text: "#1e1b4b", muted: "#3730a3", accent: "#4338ca", line: "#c7d2fe" },
+      dark: { bg: "#0d0f24", text: "#eef2ff", muted: "#a5b4fc", accent: "#818cf8", line: "#312e81" },
+    },
     cyberpunk: {
       light: { bg: "#faf5ff", text: "#2e1065", muted: "#6d28d9", accent: "#6d28d9", line: "#e9d5ff" },
       dark: { bg: "#13091f", text: "#f5f3ff", muted: "#a78bfa", accent: "#06b6d4", line: "#4c1d95" },
@@ -459,26 +491,20 @@ export function getTemplateSignatureBlock(templateId) {
  * Gives immediate proof of the unique value of each template.
  */
 export function renderDocumentViewportPreview(template, currentTheme) {
-  const bannerSvg = generateBannerSvg({
-    themeName: template.theme,
-    mode: currentTheme,
-    style: template.bannerStyle,
-    name: template.title,
-    role: template.persona.split("/")[0].trim(),
-  });
-
+  const bannerPath = currentTheme === "dark" ? template.bannerDark : template.bannerLight;
   const sigBlock = getTemplateSignatureBlock(template.id);
+  const layoutBadge = template.layout ? `${template.silhouette || "svg"} · ${template.layout}` : template.contrastRatio;
 
   return `
-    <div class="readme-viewport" data-id="${template.id}">
+    <div class="readme-viewport" data-id="${template.id}" data-layout="${escapeHtml(template.layout || "zen-single")}">
       <div class="viewport-header">
         <span class="viewport-dot"></span>
         <span class="viewport-title">${escapeHtml(template.id)}.md</span>
-        <span class="viewport-wcag">${template.contrastRatio}</span>
+        <span class="viewport-wcag">${escapeHtml(layoutBadge)}</span>
       </div>
       <div class="viewport-content">
         <div class="viewport-banner">
-          ${bannerSvg}
+          <img class="viewport-banner-img" src="${escapeHtml(bannerPath)}" alt="${escapeHtml(template.title)} banner" loading="lazy" />
         </div>
         <div class="viewport-body">
           <div class="viewport-identity">
@@ -495,7 +521,7 @@ export function renderDocumentViewportPreview(template, currentTheme) {
 
 /**
  * Full live GitHub README renderer for the Studio Workbench
- * Simulates exactly how the profile appears on GitHub.
+ * Reflects the template's exact sculptural SVG banner & post-header layout architecture.
  */
 export function renderFullReadmeHtml(template, profile, currentTheme) {
   const name = profile.name || "Alex Vance";
@@ -506,15 +532,9 @@ export function renderFullReadmeHtml(template, profile, currentTheme) {
     { name: "ZeroKernel", url: "https://github.com/octocat/zerokernel", description: "Minimalist RISC-V hypervisor in Rust", stars: 1530 },
   ];
 
-  const bannerSvg = generateBannerSvg({
-    themeName: template.theme,
-    mode: currentTheme,
-    style: template.bannerStyle,
-    name: name,
-    role: role,
-  });
-
+  const bannerPath = currentTheme === "dark" ? template.bannerDark : template.bannerLight;
   const sigBlock = getTemplateSignatureBlock(template.id);
+  const layout = template.layout || "zen-single";
 
   const projectsHtml = projects.map((p) => `
     <div class="gh-project-card">
@@ -526,31 +546,86 @@ export function renderFullReadmeHtml(template, profile, currentTheme) {
     </div>
   `).join("");
 
+  const identityBlock = `
+    <div class="gh-identity-block">
+      <h1 class="gh-name">${escapeHtml(name)}</h1>
+      <p class="gh-role">${escapeHtml(role)}</p>
+    </div>`;
+
+  const overviewBlock = `
+    <div class="gh-section">
+      <h2 class="gh-heading">Overview</h2>
+      <p class="gh-text">${escapeHtml(summary)}</p>
+    </div>`;
+
+  const projectsBlock = `
+    <div class="gh-section">
+      <h2 class="gh-heading">Selected Projects</h2>
+      <div class="gh-projects-grid">${projectsHtml}</div>
+    </div>`;
+
+  let bodyMarkup = "";
+  if (layout === "sidebar-left") {
+    bodyMarkup = `
+      <div class="gh-layout-grid gh-layout-sidebar-left">
+        <aside class="gh-col">${identityBlock}${sigBlock}</aside>
+        <div class="gh-col">${overviewBlock}${projectsBlock}</div>
+      </div>`;
+  } else if (layout === "sidebar-right") {
+    bodyMarkup = `
+      <div class="gh-layout-grid gh-layout-sidebar-right">
+        <div class="gh-col">${identityBlock}${overviewBlock}${projectsBlock}</div>
+        <aside class="gh-col">${sigBlock}</aside>
+      </div>`;
+  } else if (layout === "editorial-spread") {
+    bodyMarkup = `
+      <div class="gh-editorial-head">${identityBlock}<hr class="gh-editorial-rule" /></div>
+      <div class="gh-layout-grid gh-layout-spread">
+        <div class="gh-col">${overviewBlock}</div>
+        <div class="gh-col">${sigBlock}${projectsBlock}</div>
+      </div>`;
+  } else if (layout === "bento-dashboard") {
+    bodyMarkup = `
+      ${identityBlock}
+      <div class="gh-layout-grid gh-layout-bento">
+        <div class="gh-col">${overviewBlock}</div>
+        <div class="gh-col">${sigBlock}</div>
+      </div>
+      ${projectsBlock}`;
+  } else if (layout === "accordion-dossier") {
+    bodyMarkup = `
+      ${identityBlock}
+      ${overviewBlock}
+      <details class="gh-drawer" open><summary><strong>Featured Projects &amp; Repositories</strong></summary>${projectsBlock}</details>
+      <details class="gh-drawer"><summary><strong>Architecture, Governance &amp; Signature Telemetry</strong></summary>${sigBlock}</details>`;
+  } else if (layout === "character-sheet") {
+    bodyMarkup = `
+      ${identityBlock}
+      <div class="gh-layout-grid gh-layout-spread">
+        <div class="gh-col">${sigBlock}</div>
+        <div class="gh-col">${overviewBlock}</div>
+      </div>
+      ${projectsBlock}`;
+  } else if (layout === "timeline-spine") {
+    bodyMarkup = `
+      ${identityBlock}
+      <div class="gh-layout-grid gh-layout-timeline">
+        <div class="gh-col">${sigBlock}${overviewBlock}</div>
+        <div class="gh-col">${projectsBlock}</div>
+      </div>`;
+  } else {
+    bodyMarkup = `${identityBlock}${sigBlock}${overviewBlock}${projectsBlock}`;
+  }
+
   return `
-    <article class="gh-profile-document">
+    <article class="gh-profile-document" data-layout="${escapeHtml(layout)}">
       <div class="gh-banner-wrapper">
-        ${bannerSvg}
+        <img class="viewport-banner-img" src="${escapeHtml(bannerPath)}" alt="Banner: ${escapeHtml(name)}" />
       </div>
       <div class="gh-content-wrapper">
-        <h1 class="gh-name">${escapeHtml(name)}</h1>
-        <p class="gh-role">${escapeHtml(role)}</p>
-        
-        ${sigBlock}
-
-        <div class="gh-section">
-          <h2 class="gh-heading">Overview</h2>
-          <p class="gh-text">${escapeHtml(summary)}</p>
-        </div>
-
-        <div class="gh-section">
-          <h2 class="gh-heading">Selected Projects</h2>
-          <div class="gh-projects-grid">
-            ${projectsHtml}
-          </div>
-        </div>
-
+        ${bodyMarkup}
         <div class="gh-footer">
-          <p><sub>Généré avec ReadMy · 100% GFM et SVG locaux · Zéro dépendance d'exécution</sub></p>
+          <p><sub>Generated by ReadMy (${escapeHtml(template.id)} · ${escapeHtml(layout)}) · 100% local GFM &amp; SVG · Zero runtime dependencies</sub></p>
         </div>
       </div>
     </article>
