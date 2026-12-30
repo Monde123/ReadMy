@@ -1,28 +1,30 @@
-# Galerie ReadMy
+# ReadMy Template Gallery
 
-Catalogue officiel des gabarits disponibles. Rendu déterministe, zéro dépendance externe, conforme WCAG 2.2.
+Official catalog of all **22 zero-dependency templates**. Every template features a bespoke **non-rectangular local SVG header silhouette** (8 sculptural families), a dedicated **post-header GitHub-safe page architecture** (8 layout engines), WCAG 2.1 AA contrast (`>= 4.5:1`) across **12 Light/Dark themes**, and passes `< 40%` pairwise visual uniqueness in CI.
 
-| Gabarit | Public cible | Thème | Style Bandeau | Layout | Aperçu |
-|---|---|---|---|---|---|
-| [003-ai-engineer](templates/003-ai-engineer/README.md) | IA & Machine Learning | ink | cyber-hud | Cartes 2 colonnes | [SVG](templates/003-ai-engineer/assets/banner-light.svg) |
-| [013-magazine-editorial](templates/013-magazine-editorial/README.md) | Auteurs & Journalistes tech | paper | masthead | Liste | [SVG](templates/013-magazine-editorial/assets/banner-light.svg) |
-| [014-neon-command-center](templates/014-neon-command-center/README.md) | SRE & Systèmes distribués | signal | cyber-hud | Cartes & Métriques | [SVG](templates/014-neon-command-center/assets/banner-light.svg) |
-| [016-data-dashboard](templates/016-data-dashboard/README.md) | Streaming Data & OLAP | ink | cyber-hud | Cartes & Métriques | [SVG](templates/016-data-dashboard/assets/banner-light.svg) |
-| [024-pitch-deck](templates/024-pitch-deck/README.md) | Fondateurs & Startups | paper | masthead | Cartes & Pitch | [SVG](templates/024-pitch-deck/assets/banner-light.svg) |
-| [025-security-lab](templates/025-security-lab/README.md) | Recherche en sécurité & Red Team | signal | terminal | Tableau | [SVG](templates/025-security-lab/assets/banner-light.svg) |
-| [031-cyberpunk-netrunner](templates/031-cyberpunk-netrunner/README.md) | Hackers & Sécurité offensive | violet | cyber-hud | Cartes 2 colonnes | [SVG](templates/031-cyberpunk-netrunner/assets/banner-light.svg) |
-| [033-dungeon-rpg-character-sheet](templates/033-dungeon-rpg-character-sheet/README.md) | RPG & Devs aventuriers | signal | retro-ascii | Cartes & Stats RPG | [SVG](templates/033-dungeon-rpg-character-sheet/assets/banner-light.svg) |
-| [034-audio-synth-rack](templates/034-audio-synth-rack/README.md) | Audio DSP & Synthèse modulaire | ink | blueprint | Cartes 2 colonnes | [SVG](templates/034-audio-synth-rack/assets/banner-light.svg) |
-| [036-fintech-saas-builder](templates/036-fintech-saas-builder/README.md) | Fintech & Systèmes financiers | paper | blueprint | Cartes & SLA | [SVG](templates/036-fintech-saas-builder/assets/banner-light.svg) |
-| [minimal](templates/minimal/README.md) | Débutant, épuré | paper | rule | Liste | [SVG](templates/minimal/assets/banner-light.svg) |
-| [engineer](templates/engineer/README.md) | Ingénieur plateforme | ink | sheet | Cartes 2 colonnes | [SVG](templates/engineer/assets/banner-light.svg) |
-| [creator](templates/creator/README.md) | Designers d'interface | violet | masthead | Cartes 2 colonnes | [SVG](templates/creator/assets/banner-light.svg) |
-| [terminal](templates/terminal/README.md) | Outils CLI & Unix | ink | terminal | Tableau | [SVG](templates/terminal/assets/banner-light.svg) |
-| [student](templates/student/README.md) | Étudiants & Apprentissage | violet | sheet | Liste | [SVG](templates/student/assets/banner-light.svg) |
-| [academic](templates/academic/README.md) | Chercheurs & Universitaires | paper | sheet | Tableau | [SVG](templates/academic/assets/banner-light.svg) |
-| [maintainer](templates/maintainer/README.md) | Mainteneurs Open Source | paper | rule | Tableau | [SVG](templates/maintainer/assets/banner-light.svg) |
-| [founder](templates/founder/README.md) | Porteurs d'offre | signal | masthead | Tableau | [SVG](templates/founder/assets/banner-light.svg) |
-| [security](templates/security/README.md) | Sécurité défensive | signal | terminal | Tableau | [SVG](templates/security/assets/banner-light.svg) |
-| [journey](templates/journey/README.md) | Chronologie de carrière | violet | rule | Liste | [SVG](templates/journey/assets/banner-light.svg) |
+| Template | Target Persona | Theme | SVG Silhouette (`banner`) | Post-Header Layout | Preview |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| [003-ai-engineer](../templates/003-ai-engineer/README.md) | AI & ML Systems Engineers | `cobalt` | `prism` (`neural`) | `sidebar-right` | [Light](../templates/003-ai-engineer/assets/banner-light.svg) · [Dark](../templates/003-ai-engineer/assets/banner-dark.svg) |
+| [004-mobile-developer](../templates/004-mobile-developer/README.md) | Native & Cross-Platform Mobile | `violet` | `bento` (`device`) | `sidebar-left` | [Light](../templates/004-mobile-developer/assets/banner-light.svg) · [Dark](../templates/004-mobile-developer/assets/banner-dark.svg) |
+| [005-frontend-developer](../templates/005-frontend-developer/README.md) | Frontend & Design Systems | `rose` | `bento` (`canvas`) | `bento-dashboard` | [Light](../templates/005-frontend-developer/assets/banner-light.svg) · [Dark](../templates/005-frontend-developer/assets/banner-dark.svg) |
+| [013-magazine-editorial](../templates/013-magazine-editorial/README.md) | Tech Writers & Editors | `paper` | `typographic` (`editorial`) | `editorial-spread` | [Light](../templates/013-magazine-editorial/assets/banner-light.svg) · [Dark](../templates/013-magazine-editorial/assets/banner-dark.svg) |
+| [014-neon-command-center](../templates/014-neon-command-center/README.md) | SRE & Distributed Systems | `emerald` | `prism` (`cyber-hud`) | `bento-dashboard` | [Light](../templates/014-neon-command-center/assets/banner-light.svg) · [Dark](../templates/014-neon-command-center/assets/banner-dark.svg) |
+| [016-data-dashboard](../templates/016-data-dashboard/README.md) | Real-Time Data & Streaming | `indigo` | `bento` (`telemetry`) | `sidebar-right` | [Light](../templates/016-data-dashboard/assets/banner-light.svg) · [Dark](../templates/016-data-dashboard/assets/banner-dark.svg) |
+| [024-pitch-deck](../templates/024-pitch-deck/README.md) | Startup Founders & Pitch | `signal` | `artifact` (`keynote`) | `editorial-spread` | [Light](../templates/024-pitch-deck/assets/banner-light.svg) · [Dark](../templates/024-pitch-deck/assets/banner-dark.svg) |
+| [025-security-lab](../templates/025-security-lab/README.md) | Offensive/Defensive Security Lab | `crimson` | `crest` (`shield`) | `accordion-dossier` | [Light](../templates/025-security-lab/assets/banner-light.svg) · [Dark](../templates/025-security-lab/assets/banner-dark.svg) |
+| [031-cyberpunk-netrunner](../templates/031-cyberpunk-netrunner/README.md) | Exploit & Firmware Researchers | `indigo` | `cascade` (`retro-ascii`) | `sidebar-left` | [Light](../templates/031-cyberpunk-netrunner/assets/banner-light.svg) · [Dark](../templates/031-cyberpunk-netrunner/assets/banner-dark.svg) |
+| [033-dungeon-rpg-character-sheet](../templates/033-dungeon-rpg-character-sheet/README.md) | Diegetic RPG & Game Devs | `amber` | `crest` (`quest`) | `character-sheet` | [Light](../templates/033-dungeon-rpg-character-sheet/assets/banner-light.svg) · [Dark](../templates/033-dungeon-rpg-character-sheet/assets/banner-dark.svg) |
+| [034-audio-synth-rack](../templates/034-audio-synth-rack/README.md) | Audio DSP & Modular Synth | `amber` | `wave` (`waveform`) | `accordion-dossier` | [Light](../templates/034-audio-synth-rack/assets/banner-light.svg) · [Dark](../templates/034-audio-synth-rack/assets/banner-dark.svg) |
+| [036-fintech-saas-builder](../templates/036-fintech-saas-builder/README.md) | Fintech & Core Ledger Architects | `slate` | `isometric` (`ledger`) | `accordion-dossier` | [Light](../templates/036-fintech-saas-builder/assets/banner-light.svg) · [Dark](../templates/036-fintech-saas-builder/assets/banner-dark.svg) |
+| [academic](../templates/academic/README.md) | Researchers & Professors | `slate` | `crest` (`diploma`) | `sidebar-left` | [Light](../templates/academic/assets/banner-light.svg) · [Dark](../templates/academic/assets/banner-dark.svg) |
+| [creator](../templates/creator/README.md) | Creative Technologists & Media | `paper` | `wave` (`studio`) | `character-sheet` | [Light](../templates/creator/assets/banner-light.svg) · [Dark](../templates/creator/assets/banner-dark.svg) |
+| [engineer](../templates/engineer/README.md) | Systems & Platform Engineers | `ink` | `isometric` (`blueprint`) | `sidebar-right` | [Light](../templates/engineer/assets/banner-light.svg) · [Dark](../templates/engineer/assets/banner-dark.svg) |
+| [founder](../templates/founder/README.md) | Product Founders & Builders | `teal` | `typographic` (`masthead`) | `editorial-spread` | [Light](../templates/founder/assets/banner-light.svg) · [Dark](../templates/founder/assets/banner-dark.svg) |
+| [journey](../templates/journey/README.md) | Career Timeline & Milestones | `violet` | `wave` (`horizon`) | `timeline-spine` | [Light](../templates/journey/assets/banner-light.svg) · [Dark](../templates/journey/assets/banner-dark.svg) |
+| [maintainer](../templates/maintainer/README.md) | Open-Source Maintainers | `slate` | `artifact` (`sheet`) | `accordion-dossier` | [Light](../templates/maintainer/assets/banner-light.svg) · [Dark](../templates/maintainer/assets/banner-dark.svg) |
+| [minimal](../templates/minimal/README.md) | Clean, Ultra-Minimalist | `cobalt` | `typographic` (`rule`) | `zen-single` | [Light](../templates/minimal/assets/banner-light.svg) · [Dark](../templates/minimal/assets/banner-dark.svg) |
+| [security](../templates/security/README.md) | Defensive Security & Hardening | `rose` | `cascade` (`vault`) | `sidebar-left` | [Light](../templates/security/assets/banner-light.svg) · [Dark](../templates/security/assets/banner-dark.svg) |
+| [student](../templates/student/README.md) | Students & Learners | `crimson` | `artifact` (`notebook`) | `timeline-spine` | [Light](../templates/student/assets/banner-light.svg) · [Dark](../templates/student/assets/banner-dark.svg) |
+| [terminal](../templates/terminal/README.md) | Unix Shell & CLI Craftspeople | `ink` | `cascade` (`terminal`) | `zen-single` | [Light](../templates/terminal/assets/banner-light.svg) · [Dark](../templates/terminal/assets/banner-dark.svg) |
 
-L'archive historique des anciens gabarits reste accessible dans [archive/v1](archive/v1/README.md).
+The historical v1 archive remains available in [archive/v1](../archive/v1/README.md).

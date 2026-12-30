@@ -1,100 +1,181 @@
 # ReadMy
 
-Un README de profil GitHub qui reste lisible sans Shields, Vercel ni Heroku : des données, un thème, du Markdown et deux SVG locaux.
+**Indestructible, zero-dependency GitHub Profile READMEs — built from declarative YAML, 12 WCAG-verified themes, and 22 bespoke local SVG banners.**
 
-![Bandeau du gabarit AI Engineer](templates/003-ai-engineer/assets/banner-light.svg)
+> **English** · [Français](README.fr.md) · [Live Web Studio](https://monde123.github.io/ReadMy/) · [Template Gallery](docs/GALERIE.md) · [Contributing (5 min)](CONTRIBUTING.md)
 
-Vingt-deux gabarits thématiques (AI, Cyberpunk, SRE, Mobile, Frontend, Audio DSP, Fintech, RPG, Design). Une commande instantanée. Une skill autonome qui interroge l'API GitHub sans inventer de faits ni dépendre de services tiers.
+ReadMy replaces fragile third-party stats cards (Vercel/Heroku cold starts, broken shields, rate-limited endpoints) with **100% local, deterministic Markdown and SVG assets** that work in GitHub's native Light and Dark modes forever — with **zero `npm install`**.
 
-## En une minute
+---
 
-Il faut Node >= 20. Aucun `npm install`.
+## Visual Diversity, Enforced in CI (`< 40%` Similarity)
 
-### 1. Application Web Marketplace (Recommandé pour explorer)
+Every template has its own bespoke local SVG banner architecture and passes a strict `< 40%` pairwise visual uniqueness check in CI (`node cli/readmy.js visual-audit`) alongside WCAG 2.1 AA contrast (`>= 4.5:1`).
 
-Lancez l'interface Marketplace complète en local avec le serveur natif (0 dépendance), conçue selon la charte *v0 by Vercel (A Machinist's Blueprint)* :
+<table>
+  <tr>
+    <td width="50%">
+      <a href="templates/003-ai-engineer/README.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="templates/003-ai-engineer/assets/banner-dark.svg" />
+          <img alt="003-ai-engineer neural banner" src="templates/003-ai-engineer/assets/banner-light.svg" />
+        </picture>
+      </a>
+      <br /><strong>003-ai-engineer</strong> · <code>cobalt</code> · <code>neural</code>
+    </td>
+    <td width="50%">
+      <a href="templates/014-neon-command-center/README.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="templates/014-neon-command-center/assets/banner-dark.svg" />
+          <img alt="014-neon-command-center cyber-hud banner" src="templates/014-neon-command-center/assets/banner-light.svg" />
+        </picture>
+      </a>
+      <br /><strong>014-neon-command-center</strong> · <code>emerald</code> · <code>cyber-hud</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="templates/033-dungeon-rpg-character-sheet/README.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="templates/033-dungeon-rpg-character-sheet/assets/banner-dark.svg" />
+          <img alt="033-dungeon-rpg-character-sheet quest banner" src="templates/033-dungeon-rpg-character-sheet/assets/banner-light.svg" />
+        </picture>
+      </a>
+      <br /><strong>033-dungeon-rpg-character-sheet</strong> · <code>amber</code> · <code>quest</code>
+    </td>
+    <td width="50%">
+      <a href="templates/034-audio-synth-rack/README.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="templates/034-audio-synth-rack/assets/banner-dark.svg" />
+          <img alt="034-audio-synth-rack waveform banner" src="templates/034-audio-synth-rack/assets/banner-light.svg" />
+        </picture>
+      </a>
+      <br /><strong>034-audio-synth-rack</strong> · <code>amber</code> · <code>waveform</code>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <a href="templates/013-magazine-editorial/README.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="templates/013-magazine-editorial/assets/banner-dark.svg" />
+          <img alt="013-magazine-editorial editorial banner" src="templates/013-magazine-editorial/assets/banner-light.svg" />
+        </picture>
+      </a>
+      <br /><strong>013-magazine-editorial</strong> · <code>paper</code> · <code>editorial</code>
+    </td>
+    <td width="50%">
+      <a href="templates/terminal/README.md">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="templates/terminal/assets/banner-dark.svg" />
+          <img alt="terminal shell banner" src="templates/terminal/assets/banner-light.svg" />
+        </picture>
+      </a>
+      <br /><strong>terminal</strong> · <code>ink</code> · <code>terminal</code>
+    </td>
+  </tr>
+</table>
+
+Browse all 22 templates in [docs/GALERIE.md](docs/GALERIE.md) or interactively in the [Live Web Studio](https://monde123.github.io/ReadMy/).
+
+---
+
+## Why ReadMy?
+
+| Guarantee | ReadMy v2 | Typical Remote Widget Generators |
+| :--- | :--- | :--- |
+| **Runtime network dependencies** | **0** (local SVGs + pure GFM) | Shields, Vercel, Heroku, skillicons |
+| **Native Dark / Light mode** | `<picture>` + `prefers-color-scheme` | Manual theme URLs or broken contrast |
+| **WCAG 2.1 AA Contrast (`>= 4.5:1`)** | Verified in CI across all **12 themes** | Unchecked |
+| **Visual Uniqueness Guard** | Enforced `< 40%` across all 231 pairs | Cloned layouts with swapped colors |
+| **Fact Integrity (No Hallucinations)** | Refuses to fabricate repos, stars, or degrees | Often fills blanks with fake stats |
+| **Install footprint** | **Node >= 20, zero `npm install`** | Heavy build toolchains |
+
+---
+
+## 30-Second Quickstart
+
+Requires **Node.js >= 20**. No `npm install` needed.
+
+### 1. Interactive Web Marketplace & Live Studio (Recommended)
+
+Try the [Live Web Studio](https://monde123.github.io/ReadMy/) or run it locally on port `3002`:
 
 ```bash
 npm run web:serve
-# ou : node tools/serve.js
+# open http://localhost:3002
 ```
 
-Ouvrez `http://localhost:3002` pour explorer les 22 gabarits par archétype visuel, tester votre pseudo GitHub en direct dans le Studio Live, et copier vos README et commandes en un clic.
+### 2. Interactive CLI Wizard
 
-### 2. Assistant interactif CLI
+Audits your existing GitHub README, analyzes your public repos, recommends matching templates, and generates your zero-dependency profile:
 
 ```bash
 npx readmy init
 ```
 
-### 3. Adaptation directe d'un profil GitHub public
+### 3. Direct GitHub Profile Adaptation
 
 ```bash
-node cli/readmy.js adapt --github <identifiant> --template 003-ai-engineer --out ./mon-profil
+node cli/readmy.js adapt --github <username> --template 003-ai-engineer --out ./my-profile
 ```
 
-### 4. Rendu local manuel
+### 4. Local Render & Durability Audit
 
 ```bash
-node cli/readmy.js render --template 014-neon-command-center --out ./mon-profil
+# Audit any existing GitHub profile README for fragile third-party widgets
+node cli/readmy.js audit <username>
+
+# Render a template from its example or your own YAML file
+node cli/readmy.js render --template 014-neon-command-center --out ./my-profile
 ```
 
-Copiez `mon-profil/README.md` et le dossier `mon-profil/assets/` à la racine du dépôt GitHub qui porte votre identifiant (`<identifiant>/<identifiant>`), sur la branche par défaut, dépôt public. Le profil s'affiche sur `https://github.com/<identifiant>`.
+---
 
-## Galerie
+## Auto-Sync Without Third-Party Servers
 
-| Gabarit | Univers & Persona | Style SVG | Layout |
-|---|---|---|---|
-| [003-ai-engineer](templates/003-ai-engineer/README.md) | AI Systems, LLM Inference & CUDA | `cyber-hud` | Cartes 2 colonnes |
-| [004-mobile-developer](templates/004-mobile-developer/README.md) | iOS (Swift 6) & Android (Kotlin 2) | `masthead` | Cartes & Matrice Native |
-| [005-frontend-developer](templates/005-frontend-developer/README.md) | Design Systems, Tokens & Core Web Vitals | `masthead` | Cartes Bento & Badges |
-| [014-neon-command-center](templates/014-neon-command-center/README.md) | Platform SRE & Distributed Systems | `cyber-hud` | Cartes & Métriques |
-| [031-cyberpunk-netrunner](templates/031-cyberpunk-netrunner/README.md) | Offensive Security & Cyberware | `cyber-hud` | Cartes 2 colonnes |
-| [033-dungeon-rpg-character-sheet](templates/033-dungeon-rpg-character-sheet/README.md) | RPG Code-Mage & Dungeon Architect | `retro-ascii` | Cartes & Stats RPG |
-| [013-magazine-editorial](templates/013-magazine-editorial/README.md) | Tech Journalism & Long-form Essays | `masthead` | Liste typographique |
-| [024-pitch-deck](templates/024-pitch-deck/README.md) | Startup Founder, Traction & Metrics | `masthead` | Cartes & Pitch |
-| [036-fintech-saas-builder](templates/036-fintech-saas-builder/README.md) | Financial Systems & High-SLA Ledger | `blueprint` | Cartes & KPI SLA |
-| [034-audio-synth-rack](templates/034-audio-synth-rack/README.md) | Audio DSP & Modular Eurorack | `blueprint` | Cartes 2 colonnes |
-| [025-security-lab](templates/025-security-lab/README.md) | Vulnerability Research & Red Team | `terminal` | Tableau |
-| [016-data-dashboard](templates/016-data-dashboard/README.md) | Real-time Streaming & OLAP | `cyber-hud` | Cartes & Métriques |
-| [minimal](templates/minimal/README.md) | Une page courte et épurée | `rule` | Liste |
-| [engineer](templates/engineer/README.md) | Fiche technique de production | `sheet` | Cartes 2 colonnes |
-| [creator](templates/creator/README.md) | Vitrine de prototypes et design | `masthead` | Cartes 2 colonnes |
-| [terminal](templates/terminal/README.md) | Outils CLI et systèmes Unix | `terminal` | Tableau |
-| [student](templates/student/README.md) | Parcours d'apprentissage et projets | `sheet` | Liste |
-| [academic](templates/academic/README.md) | Publications de recherche | `sheet` | Tableau |
-| [maintainer](templates/maintainer/README.md) | Dépôts tenus dans le temps | `rule` | Tableau |
-| [founder](templates/founder/README.md) | Problème, offre et preuve | `masthead` | Tableau |
-| [security](templates/security/README.md) | Défense, durcissement et divulgation | `terminal` | Tableau |
-| [journey](templates/journey/README.md) | Chronologie et jalons | `rule` | Liste |
+Keep your stars and top repositories fresh automatically using your own GitHub Actions cron workflow (zero external servers):
 
-Le détail des aperçus est dans [GALERIE.md](GALERIE.md). Les archives historiques de la v1 sont conservées dans [archive/v1](archive/v1/README.md).
+- Ready-to-use workflow: [`examples/github-action-sync/readmy-sync.yml`](examples/github-action-sync/readmy-sync.yml)
+- Runs weekly on GitHub's free Actions quota, re-runs `readmy adapt`, and commits updated local SVGs only when your public profile changes.
 
-## Automatisation & Fraîcheur : Auto-Sync GitHub Action
+---
 
-Les profils statiques risquent de devenir obsolètes si vos étoiles ou vos dépôts évoluent. ReadMy résout ce problème **sans aucune dépendance à un serveur tiers** grâce à un workflow GitHub Actions programmé :
+## Contribute a Template in 5 Minutes
 
-- **Exemple prêt à l'emploi** : [`examples/github-action-sync/readmy-sync.yml`](examples/github-action-sync/readmy-sync.yml)
-- **Fonctionnement** : Un cron hebdomadaire interroge l'API GitHub, exécute `readmy adapt`, vérifie les changements, et committe automatiquement le profil régénéré si vos étoiles ou statistiques ont bougé.
-- **Bénéfice** : 100% autonome sur votre propre quota GitHub Actions gratuit, 0 service tiers (pas de Vercel ni Heroku qui dort ou tombe en panne).
+We warmly welcome new personas, WCAG themes, and bespoke SVG banner architectures!
 
-## Carte du dépôt
+```bash
+# 1. Scaffold a valid starter template in seconds
+node cli/readmy.js scaffold my-persona --theme cobalt --banner neural --projects cards
 
-- [web/](web/) — Application Web Marketplace & Showcase (SPA native, studio live, charte v0 by Vercel — A Machinist's Blueprint)
-- [ARCHITECTURE.md](ARCHITECTURE.md) — données, thèmes, composants, skill, CLI
-- Contrôle d'unicité visuelle : `node cli/readmy.js visual-audit` (également inclus dans `validate`)
-- [AUDIT_SANS_HYPOCRISIE.md](AUDIT_SANS_HYPOCRISIE.md) — audit critique sans complaisance et vérités techniques
-- [COMPETITIVE_AND_TEST_ANALYSIS.md](COMPETITIVE_AND_TEST_ANALYSIS.md) — benchmark comparatif vs github-readme-stats, metrics, snk
-- [CONTRIBUTING.md](CONTRIBUTING.md) — ajouter un gabarit
-- [POSITIONNEMENT.md](POSITIONNEMENT.md) — promesse et feuille de route
-- [AUDIT.md](AUDIT.md) — mesure du dépôt d'origine
-- [DECISIONS.md](DECISIONS.md) — registre des choix d'architecture
-- [QUALITE.md](QUALITE.md) — résultats d'exécution et tests
-- [REPORT.md](REPORT.md) — compte rendu de la modernisation
-- [CHANGELOG.md](CHANGELOG.md) — version 2.0.0
-- [design/tokens.json](design/tokens.json) — couleurs et espacements
-- [components/registry.json](components/registry.json) — composants versionnés
+# 2. Customize templates/my-persona/template.yml & profile.example.yml, then rebuild
+node tools/build.js
 
-## Licence
+# 3. Verify tests, WCAG contrast, XML validity, and < 40% visual uniqueness
+node --test tests/*.test.js
+node tools/validate.js
+node cli/readmy.js visual-audit
+```
+
+- Read the full [Contributing Guide](CONTRIBUTING.md)
+- Pick a ready-to-claim starter task in [.github/GOOD_FIRST_ISSUES.md](.github/GOOD_FIRST_ISSUES.md)
+
+---
+
+## Repository Map
+
+- [web/](web/) — Zero-dependency Web Marketplace & Live Studio SPA (*v0 by Vercel — A Machinist's Blueprint*)
+- [templates/](templates/) — 22 declarative templates (`template.yml`, `profile.example.yml`, generated `README.md` & local SVGs)
+- [design/tokens.json](design/tokens.json) — 12 WCAG 2.1 AA-verified Light/Dark themes & spacing tokens
+- [components/registry.json](components/registry.json) — 14 versioned, GitHub-safe components
+- [docs/GALERIE.md](docs/GALERIE.md) — Complete table of all 22 templates, themes, and SVG banners
+- [docs/visual-audit.md](docs/visual-audit.md) — `< 40%` visual uniqueness engine specification
+- [docs/architecture/ARCHITECTURE.md](docs/architecture/ARCHITECTURE.md) — Core vs. Web isolation, schema, and rendering architecture
+- [docs/architecture/DECISIONS.md](docs/architecture/DECISIONS.md) — Architecture Decision Records (ADRs)
+- [docs/audits/COMPETITIVE_AND_TEST_ANALYSIS.md](docs/audits/COMPETITIVE_AND_TEST_ANALYSIS.md) — Benchmarks vs. remote widget generators
+- [docs/COMMUNITY_LAUNCH.md](docs/COMMUNITY_LAUNCH.md) — Open-source promotion & contributor growth playbook
+- [archive/v1/](archive/v1/README.md) — Reversible v1 historical catalog
+
+## License
 
 MIT. Copyright (c) 2026 Moise Koudanko.

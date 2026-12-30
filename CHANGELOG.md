@@ -32,7 +32,7 @@ Le journal couvre la reconstruction. Il ne remplace pas une release GitHub.
 
 ## Prochaines actions
 
-Publier `2.0.0` seulement après validation de Moïse, à partir de [RELEASE_v2.0.0.md](RELEASE_v2.0.0.md).
+Publier `2.0.0` seulement après validation de Moïse, à partir de [docs/releases/v2.0.0.md](docs/releases/v2.0.0.md).
 
 ## Risques
 
