@@ -50,3 +50,61 @@ Avoid pitching *"yet another GitHub README generator."* Lead with the **3 hard e
 - **Fast first PR merge**: Respond to template PRs within 24–48h; CI already verifies WCAG contrast, XML/ElementTree validity, zero forbidden hosts, and `< 40%` visual uniqueness automatically.
 - **Show & Tell wall**: Feature community-contributed profiles and template authors in `docs/GALERIE.md` and GitHub Releases.
 - **Publish CLI on npm (optional milestone)**: Once `v2.1.0` stabilizes, publishing `readmy` makes `npx readmy init` work globally without cloning the repo.
+
+---
+
+## 5. Ready-to-Post Discord Launch Messages
+
+Attach a clean screenshot showing 4 distinct sculptural SVG banners (`neural`, `cyber-hud`, `quest`, `editorial`) alongside the message for 3–5× higher click-through.
+
+### `#showcase` / `#projets` (Français)
+
+```markdown
+J'en avais marre de voir mes cartes de profil GitHub afficher des erreurs 503 (Vercel/Heroku) ou ressembler à 10 000 autres profils.
+
+Alors j'ai construit **ReadMy** — un moteur open-source (MIT, Node >= 20, **zéro `npm install`**) qui génère des profils GitHub **100 % locaux et indestructibles** (GFM + SVG clair/sombre natifs, zéro serveur tiers).
+
+Ce qui change :
+- **22 gabarits** avec **8 familles de silhouettes SVG non-rectangulaires** (bento, prisme, isométrique 30°, médaillon débordant, vague, cascade 2.5D…)
+- **8 vraies mises en page post-en-tête** (sidebar, bento dashboard, double colonne éditoriale, fiche RPG, tiroirs `<details>`, timeline…)
+- **12 thèmes vérifiés WCAG >= 4.5:1** en Light & Dark
+- **Un auditeur d'unicité visuelle en CI** qui bloque automatiquement deux gabarits ayant **>= 40 % de similarité**
+
+Démo live : https://monde123.github.io/ReadMy/
+Dépôt GitHub : https://github.com/Monde123/ReadMy
+
+Curieux d'avoir vos retours — quel métier ou style de profil mériterait son propre gabarit selon vous ?
+```
+
+### `#showcase` / `#show-and-tell` (English)
+
+```markdown
+Got tired of GitHub profile widgets throwing 503s or looking like copy-pasted clones — so I built a zero-dependency local SVG profile engine.
+
+**ReadMy** (MIT, Node >= 20, **zero `npm install`**) compiles declarative YAML into deterministic GitHub Markdown + native Light/Dark local SVGs. No Shields, no Vercel/Heroku dynos, no broken badges ever.
+
+Highlights:
+- **22 bespoke templates** across **8 non-rectangular SVG header silhouettes** (bento, diagonal prism, 30° isometric, protruding crests, Bezier waves, cascading windows, cut artifacts)
+- **8 distinct post-header GitHub-safe page layouts** (sidebars, bento dashboard, editorial spread, interactive `<details>` dossier, timeline spine)
+- **12 WCAG 2.1 AA themes** (`>= 4.5:1`) + **strict `< 40%` pairwise visual uniqueness enforced in CI**
+- Weekly zero-server GitHub Action auto-sync included
+
+Live Studio: https://monde123.github.io/ReadMy/
+GitHub: https://github.com/Monde123/ReadMy
+
+Would love feedback on the designs — and if you want to contribute a new persona/theme, `node cli/readmy.js scaffold <id>` gets a PR ready in ~5 minutes!
+```
+
+### `#open-source` / `#good-first-issues` (Contributors)
+
+```markdown
+Looking for beginner-friendly OSS contributors (JS / SVG / Design) — zero `npm install`, 5-minute PR loop!
+
+On **ReadMy** (https://github.com/Monde123/ReadMy), we're building a catalog of indestructible, zero-third-party GitHub Profile READMEs.
+
+We just added a **one-command scaffolder** (`node cli/readmy.js scaffold <id>`) and curated starter issues (`devrel`, `embedded-hardware`, `educator`, new WCAG themes, SVG vector icons, mobile 360px audits). Every PR gets instant feedback from CI (WCAG contrast, ElementTree SVG validation, and `< 40%` visual uniqueness check).
+
+Guide: https://github.com/Monde123/ReadMy/blob/main/CONTRIBUTING.md
+Drop a message here or claim an issue if you'd like to ship a template or SVG banner!
+```
+
